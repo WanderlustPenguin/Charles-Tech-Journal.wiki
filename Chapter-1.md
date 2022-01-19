@@ -64,7 +64,7 @@ SQL(Structured Query Language)
 Layer 7-Application: Interacts with application programs that incorporate a communication component such as your Internet browser and email, includes HTTP(Hypertext Transfer Protocol) for web browsing, FTP(File Transfer Protocol) for transferring files, and SMTP(Simple Mail Transfer Protocol) for email transmission
 ***
 
-## Ethernet LAN
+## Ethernet LAN / IP Addresses
 
 CSMA/CD: The Ethernet LAN media-access method, carrier sense(looks for any data traffic) multiple access(any device on the LAN can access the network) with collision detection(notices if two devices send out data at the same time), data is exchanged using the frame format, the most common LAN in modern computer networks
 
@@ -81,7 +81,25 @@ OUI(Organizationally Unique Identifier): The first 3 bytes(6 digits) of the MAC 
 
 IP address: Unique 32-bit address that identifies on which network the computer is located as well as differentiates the computer from all other devices on the same network, assigned by IANA
 
-Classes of IP Networks: A-governments/very large networks, B-midsize companies/universities/similar, C-Small networks, D- Multicast groups
+A-class IP Network: governments/very large networks, numbers before first decimal point are network number, begins at 0
+B-class IP Network: midsize companies/universities/similar, numbers before second decimal point are network number, begins at 128
+C-class IP Network: Small networks, numbers before third decimal point are network number, begins at 192
+D-class IP Network: Multicast groups, numbers before first decimal point are network number, begins at 224
+
+Network Number: The portion of the IP address that defines which network the IP packet is originating from or being delivered to, the numbers before the relevant decimal point
+
+Host Number/Address: The portion of the IP address that defines the location of the networking device connected to the network, this is the numbers after the relevant decimal point
+
+Intranet: An internal network that provides file and resource sharing but is not accessed from the Internet
+
+Private Address: IP addresses set aside for use in private intranets, unusable on the internet
+
+IP Internetwork: A network that uses IP addressing for identifying devices connected to the network, can be used with private addresses that are registered with them
+
+TCP/IP(Transmission Control Protocol/Internet Protocol): The protocol suite used for internetworks such as the Internet
+***
+
+## Home Networks
 
 
 ***
