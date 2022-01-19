@@ -42,7 +42,7 @@ Flaws With Mesh Topology: Cable expenses, hardware costs for setup, complexity
 ***
 ***
 
-## OSI
+## OSI Model
 
 OSI(Open Systems Interconnect) Model: A standardized model containing 7 layers of focus, intended to ensure different networks are compatible with each other, network admins often describe problems by their layer number
 
