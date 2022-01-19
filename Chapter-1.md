@@ -34,8 +34,20 @@ Flaws With Star Topology: All data is sent to every device on the network by the
 Switch: A device that remembers the address of every device on the network, and directly connects two communicating devices without broadcasting to all of it's ports, improves the bandwidth efficiency, easy to upgrade to from a hub system
 ***
 
+Mesh Topology: A system in which all devices in a network are physically connected to every other device, allowing for significant redundancy, uncommon due to complexity and flaws but useful for high reliability applications
 
+Flaws With Mesh Topology: Cable expenses, hardware costs for setup, complexity
+***
 ***
 
+## OSI
+
+OSI(Open Systems Interconnect) Model: A standardized model containing 7 layers, intended to ensure different networks are compatible with each other
+
+Layer 1-Physical: Provides the electrical and mechanical connection to the network
+
+Layer 2-Handles error recovery, flow control (synchronization), and sequencing (which terminals are sending and which are receiving), MAC layer
+
+***
 
 IEEE(Institute of electrical and electronics engineers): One of the major standard setting bodies for technological development
