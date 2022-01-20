@@ -1,7 +1,5 @@
 ## Lectures
 * Routers pass data between two networks
-* 
-
 ## Book Reading
 * [[Chapter 1]]
 
