@@ -132,6 +132,45 @@ PAT(Port Address Translation): A port number is tracked with the client computer
 Port Number: a number attached to packets so the router knows what device to send data to when using NAT
 ***
 
+## LAN Assembly
+
+1. Document devices that will be connected to network and create a diagram for how they'll connect
+
+2. Connect everything together
+
+3.Configure the IP address of each computer based on the assigned addresses
+***
+
+## Cable Information/Connecting things
+
+CAT-6:Twisted-pair cables capable of carrying up to 1000Mbps (1 gigabit) of data up to a length of 100 meters
+
+RJ-45:The 8-pin modular connector used with CAT6/5e/5 cable
+
+Crossover: Transmit and receive signal pairs are crossed to properly align the transmit signal on one device with the receive signal on the other device
+
+Straight-through: Transmit and receive signal pairs are aligned end-to-end
+
+Uplink Port: Allows the connection of a switch to another R switch without having to use a crossover cable
+
+Link Light: Indicates that the transmit and receive pairs are properly aligned
+
+Link Integrity Test: Protocol used to verify that a communication link between two Ethernet devices has been established
+
+Link Pulse: Sent by each of the connected devices via the twisted-pair cables when data is not being transmitted to indicate that the link is still up
+***
+
+## LAN Troubleshooting
+
+Ping: Command used to test that a device on the network is reachable, uses IMCP, input desired IP address to test connection for specific device
+
+IMCP: Internet Control Message Protocol
+
+
+***
+
+## Letter Organizations
+
 IEEE(Institute of electrical and electronics engineers): One of the major standard setting bodies for technological development
 
 IANA(Internet Assigned Numbers Authority): The agency that assigns IP addresses to computer networks
@@ -144,6 +183,12 @@ WiFi Alliance: An  organization that tests and certifies wireless equipment for 
 
 All commands require being in command mode
 
-pconfig /all: finds MAC address, or Apple > About this MAC > more info > Network > Built-in Ethernet.
+Ipconfig /all: finds IP and MAC address, or Apple > About this MAC > more info > Network > Built-in Ethernet.
+
+IPconfig: Command used to display the computer’s address
+
+ping -t (ip address): pings specific computer until stopped
 
 to find network information:  Mac OS X: Click  the Apple icon > System Preferences > Network. 
+
+to configure computer: Apple > System Preferences > Network > Network Status, select Built-In Ethernet, Configure IPv4; select Manually.
