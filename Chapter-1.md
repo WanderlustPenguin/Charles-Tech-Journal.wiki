@@ -130,8 +130,6 @@ Overloading: Where NAT translates the home network’s private IP addresses to a
 PAT(Port Address Translation): A port number is tracked with the client computer’s private address when translating to a public address
 
 Port Number: a number attached to packets so the router knows what device to send data to when using NAT
-
-
 ***
 
 IEEE(Institute of electrical and electronics engineers): One of the major standard setting bodies for technological development
