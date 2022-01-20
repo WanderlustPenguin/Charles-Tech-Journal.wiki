@@ -83,6 +83,7 @@ IP address: Unique 32-bit address that identifies on which network the computer 
 
 A-class IP Network: governments/very large networks, numbers before first decimal point are network number, begins at 0
 B-class IP Network: midsize companies/universities/similar, numbers before second decimal point are network number, begins at 128
+
 C-class IP Network: Small networks, numbers before third decimal point are network number, begins at 192
 D-class IP Network: Multicast groups, numbers before first decimal point are network number, begins at 224
 
