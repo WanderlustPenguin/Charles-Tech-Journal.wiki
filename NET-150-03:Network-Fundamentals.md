@@ -5,4 +5,4 @@
 ***
 ## * [[course notes]]
 ## * [[Commands]]
-## * [[Network Fundamentals]]
+## * [[Networking Essentials]]
