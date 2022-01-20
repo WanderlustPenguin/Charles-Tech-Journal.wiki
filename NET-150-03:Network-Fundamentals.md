@@ -4,3 +4,5 @@
 * [[Week 1 Notes]]
 ***
 ## * [[course notes]]
+## * [[Commands]]
+## * [[Networking Fundamentals]]
