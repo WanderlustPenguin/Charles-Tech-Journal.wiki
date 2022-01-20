@@ -1,4 +1,5 @@
-* [[Chapter 1]]
+* [[Network Fundamentals]]
+* [[Week 1 Notes]]
 
 ***
 ## [[Commands]]
