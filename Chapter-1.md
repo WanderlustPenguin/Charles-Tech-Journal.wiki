@@ -101,12 +101,44 @@ TCP/IP(Transmission Control Protocol/Internet Protocol): The protocol suite used
 
 ## Home Networks
 
+Wired Network: Uses cables and connectors to establish the network connection
+Advantages: Faster network data transfer speeds(within the LAN), relatively inexpensive to set up, not susceptible to outside interference
+Disadvantages: cable connections usually require the use of specialized tools, cable installation can be labor-intensive and expensive
+
+Wireless Network/Wi-Fi(wireless fidelity): Uses radio signals to establish the network connection
+Advantages: User mobility, simple installation, no cables
+Disadvantages: Security issues, data transfer speed within the LAN can be slower than wired networks
+
+Wireless Router: Device used to interconnect wireless networking devices and to give access to wired devices and establish the broadband Internet connection to the ISP
+
+Range Extender: Device that relays the wireless signals from an access point or wireless router into areas with a weak signal or no signal at all
+
+Hotspot: A limited geographic area that provides wireless access for the public
+
+SSID(Service Set Identifier): Name that is used to identify your wireless network and is used by your access point or wireless router to establish an association(grant a wireless device access to the network)
+
+Firewall Protection: Used to prevent unauthorized access to your network
+
+SPI(Stateful Packet Inspection): Type of firewall that inspects incoming data packets to make sure they correspond to an outgoing request
+
+VPN(Virtual Private Network): Establishes a secure network connection and is a way to protect your LAN’s data from being observed by outsiders
+
+NAT(Network Address Translation): Translates the private IP address to a public address for routing over the Internet
+
+Overloading: Where NAT translates the home network’s private IP addresses to a single public IP address
+
+PAT(Port Address Translation): A port number is tracked with the client computer’s private address when translating to a public address
+
+Port Number: a number attached to packets so the router knows what device to send data to when using NAT
+
 
 ***
 
 IEEE(Institute of electrical and electronics engineers): One of the major standard setting bodies for technological development
 
 IANA(Internet Assigned Numbers Authority): The agency that assigns IP addresses to computer networks
+
+WiFi Alliance: An  organization that tests and certifies wireless equipment for compliance with the 802.11x standards
 ***
 ***
 
@@ -115,3 +147,5 @@ IANA(Internet Assigned Numbers Authority): The agency that assigns IP addresses 
 All commands require being in command mode
 
 pconfig /all: finds MAC address, or Apple > About this MAC > more info > Network > Built-in Ethernet.
+
+to find network information:  Mac OS X: Click  the Apple icon > System Preferences > Network. 
