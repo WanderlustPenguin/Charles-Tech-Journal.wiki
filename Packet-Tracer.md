@@ -1,6 +1,6 @@
 when doing packet tracer, turn ports on in config
 
-use router pt empty in packet tracer
+when not instructed otherwise, its good to use use "router pt empty" in packet tracer
 
 deploy devices by clicking their icon in the network devices or end devices category on the bottom left, and then click on the page
 command+click lets you place multiple
