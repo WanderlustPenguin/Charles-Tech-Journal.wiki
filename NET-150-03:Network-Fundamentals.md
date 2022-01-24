@@ -4,7 +4,7 @@
 * [[Week 1 Notes]]
 ***
 ## Week 2
-* 1/24/22 third class.
+* 1/24/22 third class. Covered OSI. Performed lab 2
 * [[Week 2 Notes]]
 ## * [[course notes]]
 ## * [[Commands]]
