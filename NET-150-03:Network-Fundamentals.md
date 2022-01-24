@@ -9,3 +9,4 @@
 ## * [[course notes]]
 ## * [[Commands]]
 ## * [[Networking Essentials]]
+## * [[Packet Tracer]]
