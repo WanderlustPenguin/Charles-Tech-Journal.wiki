@@ -3,6 +3,7 @@
 * 1/20/22 Second class. went over packet transfers and some basic commands. performed lab 1
 * [[Week 1 Notes]]
 ***
+## Week 2
 * 1/24/22 third class.
 * [[Week 2 Notes]]
 ## * [[course notes]]
