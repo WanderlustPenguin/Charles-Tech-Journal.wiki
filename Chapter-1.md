@@ -131,6 +131,8 @@ Overloading: Where NAT translates the home network’s private IP addresses to a
 PAT(Port Address Translation): A port number is tracked with the client computer’s private address when translating to a public address
 
 Port Number: a number attached to packets so the router knows what device to send data to when using NAT
+
+The choice of wired or wireless technology does not impact public access. The data rate for the connection to/from the ISP is the limiting factor for the data transfer rate for public access
 ***
 
 ## LAN Assembly
