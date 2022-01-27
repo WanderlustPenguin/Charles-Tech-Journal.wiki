@@ -5,6 +5,7 @@
 ***
 ## Week 2
 * 1/24/22 third class. Covered OSI. Performed lab 2
+* 1/27/22 Fourth class. Covered IP and MAC. performed lab 3
 * [[Week 2 Notes]]
 ## * [[course notes]]
 ## * [[Commands]]
