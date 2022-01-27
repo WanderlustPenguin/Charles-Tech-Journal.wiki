@@ -75,7 +75,7 @@ Trailer: consists of a 4-byte cyclic redundancy check (CRC) value used for error
 
 NIC(Network Interface Card): The electronic hardware used to interface the computer to the network
 
-MAC/Ethernet/Physical/Hardware/Adapter Address: A unique 6-byte address assigned by the vendor of the network interface card, consists of 12 hexadecimal digits, the first 6 digits are the OUI and the last 6 are a unique value for the OUI
+MAC/Ethernet/Physical/Hardware/Adapter Address: A unique 6-byte address assigned by the vendor of the network interface card, consists of 12 hexadecimal digits, the first 6 digits are the OUI and the last 6 are a unique value for the OUI that assigned it
 
 OUI(Organizationally Unique Identifier): The first 3 bytes(6 digits) of the MAC address that identifies the manufacturer of the network hardware, assigned by the IEEE
 
