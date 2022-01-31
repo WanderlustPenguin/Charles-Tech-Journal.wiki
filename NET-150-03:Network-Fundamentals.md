@@ -4,9 +4,15 @@
 * [[Week 1 Notes]]
 ***
 ## Week 2
-* 1/24/22 third class. Covered OSI. Performed lab 2
+* 1/24/22 Third class. Covered OSI. Performed lab 2
 * 1/27/22 Fourth class. Covered IP and MAC. performed lab 3
 * [[Week 2 Notes]]
+***
+## Week 3
+* 1/31/22 Fifth Class. 
+
+* [[ Week 3 Notes]]
+
 ## * [[course notes]]
 ## * [[Commands]]
 ## * [[Networking Essentials]]
