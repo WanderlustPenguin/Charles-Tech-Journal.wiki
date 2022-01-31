@@ -7,3 +7,5 @@ ping (name/address): tries to form a connection with the address. lets you know 
 tracert (website name): shows the hops used to reach the desired website. good for finding where along the line a problem is
 
 nslookup (websitename): gives name of a server and its IP address(es). finds information
+
+ARPrequest: finds ARP
