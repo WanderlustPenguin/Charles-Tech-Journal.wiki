@@ -63,11 +63,39 @@ Flooding: The term used to describe what happens when a switch doesn’t have th
 
 Broadcast Domain: An area in which any network broadcast sent over the network is seen by all networking devices
 
-Store-And-Forward: A mode in which an entire frame of data is received before any decision is made regarding forwarding the data packet to its destination
+Store-And-Forward: A mode in which an entire frame of data is received before any decision is made regarding forwarding the data packet to its destination, checks for errors but takes a while
 
-Cut-Through: A mode in which a data packet is forwarded to the destination as soon as the destination MAC address has been read
+Cut-Through: A mode in which a data packet is forwarded to the destination as soon as the destination MAC address has been read, fast, but doesn't check for errors
 
 Switch Latency: The length of time a data packet takes from the time it enters a switch until it exits
+
+Adaptive Cut-Through: This mode is a combination of the store-and-forward and cut-through modes, cut-through is used until an Error Threshold is reached
+
+Error Threshold: The point at which the number of errors in the data packets has reached a threshold, and the switch changes from cut-through mode to store-and-forward mode
+
+MLS(Multilayer Switch): A switch that operates at layer 2 but functions at the higher layers
+
+Wire Speed Routing: A situation in which data packets are processed as quickly as they arrive
+***
+
+## Router
+
+Network Address: Another name for a layer 3 address
+
+Logical Address: The IP address location of a network and the address location of a host in a network
+
+Port/Router Interface: The physical connection where a router connects to a network
+
+Media Converter: A device used to adapt a layer 1 (physical layer) technology to another layer 1 technology
+
+Jitter: result of variable data packet arrival time, lag
+
+Network Latency: The time it takes Data to go from it's source to it's destination
+***
+
+## Interconnecting LAN With Router
+
+
 
 
 
