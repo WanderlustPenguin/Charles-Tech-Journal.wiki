@@ -3,6 +3,15 @@
 
 Campus Network: A collection of two or more interconnected LANs in a limited geographic area
 ***
+## ARP Protocol Steps
+
+* 1. Computer 1 checks its ARP cache to determine if it already has the MAC address of computer 2. If yes go to step 6, if no go to step 2
+* 2. Computer 1 generates an ARP request message for computer 2, with its own MAC and IP information included.
+* 3. Computer 1 broadcasts the ARP request message on its local network.
+* 4. Every local network device processes the ARP request message. Computers that are not computer 2 discard the message, computer 2 generates an ARP reply message and updates its ARP cache with computer 1 MAC and IP information.
+* 5. Computer 2 sends an ARP reply message directly to computer 1.
+* 6. Computer 1 receives the ARP reply message and updates its ARP cache with the MAC and IP of computer 2.
+***
 
 ## Network Bridge
 
@@ -21,17 +30,7 @@ Broadcast Storm: An excessive amount of ARP broadcasts, could cause Network Slow
 Network Slowdown: Degraded network performance
 
 ARP Cache/Table: Temporary storage of MAC addresses recently contacted
-***
 
-## ARP Protocol Steps
-
-* 1. Computer 1 checks its ARP cache to determine if it already has the MAC address of computer 2. If yes go to step 6, if no go to step 2
-* 2. Computer 1 generates an ARP request message for computer 2, with its own MAC and IP information included.
-* 3. Computer 1 broadcasts the ARP request message on its local network.
-* 4. Every local network device processes the ARP request message. Computers that are not computer 2 discard the message, computer 2 generates an ARP reply message and updates its ARP cache with computer 1 MAC and IP information.
-* 5. Computer 2 sends an ARP reply message directly to computer 1.
-* 6. Computer 1 receives the ARP reply message and updates its ARP cache with the MAC and IP of computer 2.
-***
 Transparent Bridge: A bridge that interconnects two LANs running the same type of protocol
 
 Translation Bridge: A bridge that is used to interconnect two LANs that are operating two different networking protocols
