@@ -80,7 +80,7 @@ Wire Speed Routing: A situation in which data packets are processed as quickly a
 
 ## Router
 
-Network Address: Another name for a layer 3 address
+Network Address: Another name for a layer 3 address, zip code
 
 Logical Address: The IP address location of a network and the address location of a host in a network
 
