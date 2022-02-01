@@ -95,7 +95,42 @@ Network Latency: The time it takes Data to go from it's source to it's destinati
 
 ## Interconnecting LAN With Router
 
+Enterprise Network: The network used by a large company
 
+FAO/0,FAO/1: fast ethernet port
 
+SO/0, SO/1: Serial port
 
+outing Table: A table that keeps track of the routes to use for forwarding data to its destination
 
+Gateway Address/default gateway/Router: A networking device that enables hosts in a LAN to connect to networks (and hosts) outside the LAN
+***
+
+## Configuring the Network Interface: Auto-Negotiation
+
+Auto negotiation: A protocol used by interconnected electronic devices to negotiate the most effective link speed, done by both devices sharing their link capabilities with each other and using the shared information to establish the fastest possible link speed, done by ethernet cables when they first connect
+
+Auto Link advantages: Useful in LANs that have multiple users with multiple connection capabilities, The auto-negotiation feature can maximize the data links’ throughput
+
+Auto Link Disadvantages: Not recommended for fixed data links such as the backbone in a network, A failed negotiation on a functioning link can cause a link failure
+
+FLP(Fast Link Pulse):A burst that carries configuration information between each end of a data link
+
+Full Duplex: A mode in which a communications device can transmit and receive at the same time
+
+Half Duplex: A mode in which a communications device can transmit or receive, but not both at the same time
+***
+
+## Console Port Connection
+
+RS-232: A serial communications port
+
+DB-9: A 9-pin connector
+
+DB-25:A 25-pin connector
+
+Console Cable: A cable that connects a router’s console port to a computer’s serial port
+
+COM1,COM2: The computer’s serial communication ports
+
+Rollover Cable: A cable with the signals reversed at each end
