@@ -5,7 +5,7 @@
 * excessive FF:FFF are a broadcast
 * ARP ping?
 * IP addresses gave 32 bits
-* IP addresses have 4 sections consisting of 8 numbers, separated by periods
+* IP addresses have 4 sections consisting of 8 numbers separated by periods, called octets
 * 255.225 means everything is on
 * similar IPs(all same numbers except the final number set) are in the same network
 * Come up with IP scheme, can use for every lab
