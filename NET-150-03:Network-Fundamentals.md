@@ -10,8 +10,11 @@
 ***
 ## Week 3
 * 1/31/22 Fifth Class. Covered LAN and ARP
-
+* 2/3/22 Sixth Class. Continued Covering ARP
 * [[ Week 3 Notes]]
+***
+## Week 4
+* 2/7/22 Seventh Class.
 
 ## * [[course notes]]
 ## * [[Commands]]
