@@ -2,7 +2,7 @@ OSI(Open Systems Interconnect) Model: A standardized model containing 7 layers o
 
 Layer 1-Physical: Provides the electrical and mechanical connection to the network, an example of tech on this layer is network interface cards
 
-Layer 2-Data Link: Handles error recovery, flow control (synchronization), and sequencing (which terminals are sending and which are receiving), MAC layer
+Layer 2-Data Link: Handles error recovery, flow control (synchronization), and sequencing (which terminals are sending and which are receiving), MAC layer, LAN
 
 MAC(Media Access Control): device addresses, also called ethernet address
 
