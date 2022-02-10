@@ -14,7 +14,8 @@
 * [[ Week 3 Notes]]
 ***
 ## Week 4
-* 2/7/22 Seventh Class.
+* 2/7/22 Seventh Class. minor ARP discussion, mostly Lab 4
+* 2/10/22 Eight Class.
 
 ## * [[course notes]]
 ## * [[Commands]]
