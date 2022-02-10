@@ -12,7 +12,8 @@
 
 * when pinging in packet tracer use the closed envelope at the top of the page instead of the ping command for each computer
 
-*
+* to crate a default gateway IP you go into a devices config, hit settings, and input the desired number
+* you then repeat the same on a multilayer switch or router, matching the gateway of specific port with the device it connects to
 ***
 Commands
 show mac-address-table: shows the MAC of devices connected to a network
