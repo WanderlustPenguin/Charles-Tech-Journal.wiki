@@ -1,5 +1,7 @@
 ## Lectures
 * ARP operates on the LAN
+* IP address is 32 bit, also called logical address
+* Subnet mask tells you what network it is on and the device ID
 ***
 ## Lab
 * when building a network give all computers a unique IP address and a non unique net mask
