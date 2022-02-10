@@ -2,7 +2,8 @@
 * ARP operates on the LAN
 * IP address is 32 bit, also called logical address
 * Subnet mask tells you what network it is on and the device ID
-* default Gateway- Router IP, Gateway, how to get out of the network, where computers send their data, A subnet mask is a 32-bit number created by setting host bits to all 0s and setting network bits to all 1s. In this way, the subnet mask separates the IP address into the network and host addresses.
+* default Gateway- Router IP, Gateway, how to get out of the network, where computers send their data, A subnet mask is a 32-bit number created by setting host bits to all 0s and setting network bits to all 1s, dividing an IP address into two parts. One part identifies the host (computer), the other part identifies the network.
+
 ***
 ## Lab
 * when building a network give all computers a unique IP address and a non unique net mask
