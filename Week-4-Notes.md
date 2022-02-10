@@ -2,7 +2,7 @@
 * ARP operates on the LAN
 * IP address is 32 bit, also called logical address
 * Subnet mask tells you what network it is on and the device ID
-* Network Gateway- Router IP, Gateway, how to get out of the network, where computers send their data
+* default Gateway- Router IP, Gateway, how to get out of the network, where computers send their data
 ***
 ## Lab
 * when building a network give all computers a unique IP address and a non unique net mask
