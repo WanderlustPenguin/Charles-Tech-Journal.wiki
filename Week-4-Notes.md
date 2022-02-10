@@ -13,7 +13,11 @@
 * when pinging in packet tracer use the closed envelope at the top of the page instead of the ping command for each computer
 
 * to crate a default gateway IP you go into a devices config, hit settings, and input the desired number
-* you then repeat the same on a multilayer switch or router, matching the gateway of specific port with the device it connects to
+* you then repeat the same on a multilayer switch or router, matching the gateway of specific port with the device it connects to by going to the relevant ethernet connection
+* you enter simulation mode by hitting the simulation button in the bottom right corner
+* you can choose what packets you see by clicking the edit files button and making sure that only the ones you want to see have checkmarks, easily done by hitting the show all/none button right next to the edit files and then going to the edit files and clicking the the type of packet you want to see
+
+* 
 ***
 Commands
 show mac-address-table: shows the MAC of devices connected to a network
