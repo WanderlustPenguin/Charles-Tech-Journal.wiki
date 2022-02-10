@@ -9,13 +9,13 @@
 * [[Week 2 Notes]]
 ***
 ## Week 3
-* 1/31/22 Fifth Class. Covered LAN and ARP
-* 2/3/22 Sixth Class. Continued Covering ARP
+* 1/31/22 Fifth Class. Covered LAN and ARP. performed lab 4
+* 2/3/22 Sixth Class. Continued Covering ARP. performed lab 5
 * [[ Week 3 Notes]]
 ***
 ## Week 4
-* 2/7/22 Seventh Class. minor ARP discussion, mostly Lab 4
-* 2/10/22 Eight Class.
+* 2/7/22 Seventh Class. minor ARP and switch discussion. Performed Lab 6
+* 2/10/22 Eight Class. covered multi layer switches.
 
 ## * [[course notes]]
 ## * [[Commands]]
