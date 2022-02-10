@@ -19,6 +19,7 @@
 * you can choose what packets you see by clicking the edit files button and making sure that only the ones you want to see have checkmarks, easily done by hitting the show all/none button right next to the edit files and then going to the edit files and clicking the the type of packet you want to see
 
 * in simulation mode you need to intentionally activate time and have a section on the top right that shows you when different things occurred, which you can click on to look at the packet details. You can also filter the packet section.
+* Router ports need to be turned on
 * you can save router configurations by going to the configuration tab and then hitting save NVRAM
 ***
 Commands
