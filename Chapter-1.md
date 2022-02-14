@@ -79,7 +79,7 @@ MAC/Ethernet/Physical/Hardware/Adapter Address: A unique 6-byte address assigned
 
 OUI(Organizationally Unique Identifier): The first 3 bytes(6 digits) of the MAC address that identifies the manufacturer of the network hardware, assigned by the IEEE
 
-IP address: Unique 32-bit address that identifies on which network the computer is located as well as differentiates the computer from all other devices on the same network, assigned by IANA
+IP address: Unique 32(48?)-bit address that identifies on which network the computer is located as well as differentiates the computer from all other devices on the same network, assigned by IANA
 
 A-class IP Network: governments/very large networks, numbers before first decimal point are network number, begins at 0
 
