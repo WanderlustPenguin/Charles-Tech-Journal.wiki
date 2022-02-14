@@ -2,10 +2,11 @@
 * Needed for routing: IP addresses help us find devices outside the network, subnet mask helps us find network
 * inside and outside IPs exist, outside is for the world, inside is for inside the network
 * Switches and hubs are typically the first number of a subnet mask ex. xxx.xx.xx.1
-* Class A network: big business, university, government
-* Class B network: medium network
-* Class C network: others
-* routing table: includes IP, Port, and the number of hops it takes to get there
+* Class A network: big business, university, government, small network larger hosts
+* Class B network: medium network, medium hosts
+* Class C network: others, large network, smaller hosts
+* routing table: includes IP, Port, and the number of router hops it takes to get there(if directly connected it's 0 not 1)
+
 ***
 ## Lab
 
