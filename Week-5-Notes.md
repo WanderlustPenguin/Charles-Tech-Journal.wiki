@@ -14,4 +14,4 @@ Make sure all router IPs actually match what they connect to, and don't mix up t
 
 If nothing else works, disconnect and reconnect the devices
 
-To connect with a router you need to make sure all the PCs have the correct default gateway that matches the router port, and an appropriate IP address. 
+To connect with a router you need to make sure all the devices have the correct default gateway that matches the router port, and an appropriate IP address. 
