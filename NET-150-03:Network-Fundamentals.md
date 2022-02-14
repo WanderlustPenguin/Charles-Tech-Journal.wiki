@@ -15,7 +15,7 @@
 ***
 ## Week 4
 * 2/7/22 Seventh Class. minor ARP and switch discussion. Performed Lab 6
-* 2/10/22 Eight Class. covered multi layer switches. performed labs 7 and 8
+* 2/10/22 Eighth Class. covered multi layer switches. performed labs 7 and 8
 * [[ Week 4 Notes]]
 ***
 ## Week 5
