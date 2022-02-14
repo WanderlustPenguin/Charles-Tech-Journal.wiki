@@ -82,9 +82,11 @@ OUI(Organizationally Unique Identifier): The first 3 bytes(6 digits) of the MAC 
 IP address: Unique 32-bit address that identifies on which network the computer is located as well as differentiates the computer from all other devices on the same network, assigned by IANA
 
 A-class IP Network: governments/very large networks, numbers before first decimal point are network number, begins at 0
+
 B-class IP Network: midsize companies/universities/similar, numbers before second decimal point are network number, begins at 128
 
 C-class IP Network: Small networks, numbers before third decimal point are network number, begins at 192
+
 D-class IP Network: Multicast groups, numbers before first decimal point are network number, begins at 224
 
 Network Number: The portion of the IP address that defines which network the IP packet is originating from or being delivered to, the numbers before the relevant decimal point
