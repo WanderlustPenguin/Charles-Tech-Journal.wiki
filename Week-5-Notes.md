@@ -5,6 +5,7 @@
 * Class A network: big business, university, government
 * Class B network: medium network
 * Class C network: others
+* routing table: includes IP, Port, and the number of hops it takes to get there
 ***
 ## Lab
 
