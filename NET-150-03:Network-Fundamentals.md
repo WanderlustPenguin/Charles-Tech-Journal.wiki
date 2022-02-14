@@ -19,7 +19,7 @@
 * [[ Week 4 Notes]]
 ***
 ## Week 5
-* 2/14/22 Ninth Class.
+* 2/14/22 Ninth Class. Began looking at Layer 3, routing
 
 ## * [[course notes]]
 ## * [[Commands]]
