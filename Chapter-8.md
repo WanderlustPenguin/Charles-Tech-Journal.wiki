@@ -2,7 +2,7 @@ LANs have no maximum size, though the Layer 2 switches usually used to connect s
 
 Broadcast Domain: A portion of a network in which any broadcast sent out on the network are seen by all hosts
 
-Flat Domain: A network where the LANs share the same broadcast domain. The use of a flat network should be avoided if possible for the simple reason that the network response time is greatly affected
+Flat Network: A network where the LANs share the same broadcast domain. The use of a flat network should be avoided if possible for the simple reason that the network response time is greatly affected
 
 Routed Network/Layer 3 Network: A network that uses layer 3 addressing for selecting routes to forward data packets, helps separate the smaller LANs
 
