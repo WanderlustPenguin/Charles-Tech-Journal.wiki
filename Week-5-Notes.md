@@ -7,10 +7,15 @@
 * Class C network: others, large network, smaller hosts
 * routing table: includes IP, Port, and the number of router hops it takes to get there(if directly connected it's 0 not 1)
 
+* subnet mask influences network ID, if a segment is 0 on the subnet mask other than the last one, it's 0 on the network ID because it's off
+* ARP: you have an IP and you want an MAC, if ARPing a default gateway you get the router, same if you ARP anything outside the network
+* 
 ***
 ## Lab
 
-Make sure all router IPs actually match what they connect to, and don't mix up the connections
+Make sure all router port IPs actually match what they connect to, and don't mix up the connections
+
+the router port IPs are the default gateway for the connected network
 
 If nothing else works, disconnect and reconnect the devices
 
