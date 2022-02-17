@@ -19,7 +19,8 @@
 * [[ Week 4 Notes]]
 ***
 ## Week 5
-* 2/14/22 Ninth Class. Began looking at Layer 3, routing
+* 2/14/22 Ninth Class. Began looking at Layer 3, routing. Performed lab 9
+* 2/17/22 Tenth Class. Learned some more packet tracer. Performed quiz 1
 
 ## * [[course notes]]
 ## * [[Commands]]
