@@ -9,6 +9,7 @@
 
 * subnet mask influences network ID, if a segment is 0 on the subnet mask other than the last one, it's 0 on the network ID because it's off
 * ARP: you have an IP and you want an MAC, if ARPing a default gateway you get the router, same if you ARP anything outside the network
+* Layer 3 switches can act as routers
 * 
 ***
 ## Lab
