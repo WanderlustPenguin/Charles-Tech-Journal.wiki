@@ -8,3 +8,4 @@ command+click lets you place multiple
 * at the desktop tab you can set an IP address
 * ensure ports are on in the router when using it, findable in config
 * in view you can set it so you always see the label of ports that are connected
+* To connect with a router you need to make sure all the devices have the correct default gateway that matches the router port, and an appropriate IP address.
