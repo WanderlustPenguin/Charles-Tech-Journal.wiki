@@ -11,3 +11,5 @@ nslookup (websitename): gives name of a server and its IP address(es). finds inf
 ARPrequest: finds ARP
 
 show mac-address-table: shows the MAC of devices connected to a network 
+
+arp -d: clears ARP cache
