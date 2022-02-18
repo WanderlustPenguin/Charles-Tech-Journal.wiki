@@ -23,5 +23,5 @@
 * you can save router configurations by going to the configuration tab and then hitting save NVRAM
 ***
 Commands
-show mac-address-table: shows the MAC of devices connected to a network
-tracert: shows the steps of the ping between two devices, good for finding where a ping fails
+* show mac-address-table: shows the MAC of devices connected to a network
+* tracert: shows the steps of the ping between two devices, good for finding where a ping fails
