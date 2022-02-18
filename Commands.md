@@ -9,3 +9,5 @@ tracert (website name): shows the hops used to reach the desired website. good f
 nslookup (websitename): gives name of a server and its IP address(es). finds information
 
 ARPrequest: finds ARP
+
+show mac-address-table: shows the MAC of devices connected to a network 
