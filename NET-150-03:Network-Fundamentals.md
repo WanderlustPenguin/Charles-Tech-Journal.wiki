@@ -23,7 +23,7 @@
 * 2/17/22 Tenth Class. Learned some more packet tracer. Performed quiz 1
 ***
 ## Week 6
-* 2/21/22 Eleventh Class.
+* 2/21/22 Eleventh Class. Covered IP and Subnets.
 
 ## * [[course notes]]
 ## * [[Commands]]
