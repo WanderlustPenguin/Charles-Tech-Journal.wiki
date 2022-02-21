@@ -1,4 +1,15 @@
 ## Lectures
 
+* subnetting: taking one network address and splitting it into smaller subnetworks
+* MAC address: layer 2, 8 bit, hexadecimal
+* IP address: layer 3, 32 bit, binary, contains the Network ID and the Host ID
+* Network ID covers from 8 to 30 bits, Host ID is however many bits are left over. Network is 1 and host is 0 in binary
+* 255.255.255.0 is /24, and takes up 24 bits since each decimal area is worth 8 bits, written 11111111.11111111.11111111.00000000 in binary
+* 255.255.240.0 is /20, and takes up 20 bits
+* 255.255.252.0 is /22, and takes up 22 bits, written 11111111.11111111.11111100.00000000 in binary
+
+* decimal to binary: add up the part of the pattern the 1 is. above is large numbers, below are 1s and 0s, add the large number value of the one. large values work on power of 2, with the furthest right number being 2^0, and then moving 2^1,2^2 and so on
+* 
+
 ***
 ## Labs
