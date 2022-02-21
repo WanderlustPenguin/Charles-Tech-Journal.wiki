@@ -7,7 +7,7 @@
 * 255.255.255.0 is /24, and takes up 24 bits since each decimal area is worth 8 bits, written 11111111.11111111.11111111.00000000 in binary
 * 255.255.240.0 is /20, and takes up 20 bits
 * 255.255.252.0 is /22, and takes up 22 bits, written 11111111.11111111.11111100.00000000 in binary
-* number of Usable IPs is total IPs-2
+* number of Usable IPs is total IPs-2, first non usable is the .0 value used for broadcasting, and the other is the network at .255
 
 * decimal to binary: add up the part of the pattern the 1 is. above is large numbers, below are 1s and 0s, add the large number value of the one. large values work on power of 2, with the furthest right number being 2^0, and then moving 2^1,2^2 and so on
 * 
