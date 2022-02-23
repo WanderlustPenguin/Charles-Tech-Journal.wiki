@@ -15,4 +15,6 @@
 ***
 ## Labs
 * DECBIN2 in excel converts the IP into binary if done individually for each decimal area
-* same applies to netmask
+* Same applies to netmask
+* The net mask is determined by doubling the amount subtracted for each layer down from a .255, i.e. -1,-2,-4,-8
+* the .255 /xx are the multiples of 8, with /8 being .255.000.000.000, and /32 being .255.255.255.255
