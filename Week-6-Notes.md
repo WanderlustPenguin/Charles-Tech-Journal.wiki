@@ -15,3 +15,4 @@
 ***
 ## Labs
 * DECBIN2 in excel converts the IP into binary if done individually for each decimal area
+* same applies to netmask
