@@ -12,6 +12,7 @@
 * decimal to binary: add up the part of the pattern the 1 is. above is large numbers, below are 1s and 0s, add the large number value of the one. large values work on power of 2, with the furthest right number being 2^0, and then moving 2^1,2^2 and so on
 * Supernet/Supernetwork: CIDR block
 * CIDR/supernetworking:classless interdomain routing, intended to allow full utilization of otherwise used IP space
+* wasteless IPs are classless
 
 ***
 ## Labs
