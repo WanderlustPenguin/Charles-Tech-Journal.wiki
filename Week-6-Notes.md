@@ -22,4 +22,4 @@
 * The net mask is determined by doubling the amount subtracted for each layer down from a .255, i.e. -1,-2,-4,-8
 * the .255 /xx are the multiples of 8, with /8 being .255.000.000.000, and /32 being .255.255.255.255
 * Packet tracer automatically gives a subnet mask, it's always a single default, which is sometimes wrong
-* RIP
+* default gateway is just the network
