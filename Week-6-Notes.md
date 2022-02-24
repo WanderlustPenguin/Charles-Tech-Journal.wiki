@@ -13,6 +13,7 @@
 * Supernet/Supernetwork: CIDR block
 * CIDR/supernetworking:classless interdomain routing, intended to allow full utilization of otherwise used IP space
 * wasteless IPs are classless
+* usable addresses can be found with 2^(32-(/xx(A34,2)))
 
 ***
 ## Labs
