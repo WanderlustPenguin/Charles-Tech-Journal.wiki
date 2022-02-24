@@ -24,6 +24,7 @@
 ***
 ## Week 6
 * 2/21/22 Eleventh Class. Covered IP and Subnets.
+* 2/24/22 Twelfth class. covered classful IPs. Performed lab 11.
 
 ## * [[course notes]]
 ## * [[Commands]]
