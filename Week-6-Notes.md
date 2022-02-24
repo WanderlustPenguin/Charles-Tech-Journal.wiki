@@ -15,11 +15,11 @@
 * wasteless IPs are classless
 * usable addresses can be found with 2^(32-/xx)
 * subnet mask tells us how many bits are reserved for the network, and how many are allowed for the host
-* 
-
 ***
 ## Labs
 * DECBIN2 in excel converts the IP into binary if done individually for each decimal area
 * Same applies to netmask
 * The net mask is determined by doubling the amount subtracted for each layer down from a .255, i.e. -1,-2,-4,-8
 * the .255 /xx are the multiples of 8, with /8 being .255.000.000.000, and /32 being .255.255.255.255
+* Packet tracer automatically gives a subnet mask, it's always a single default, which is sometimes wrong
+* RIP
