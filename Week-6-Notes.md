@@ -14,6 +14,8 @@
 * CIDR/supernetworking:classless interdomain routing, intended to allow full utilization of otherwise used IP space
 * wasteless IPs are classless
 * usable addresses can be found with 2^(32-/xx)
+* subnet mask tells us how many bits are reserved for the network, and how many are allowed for the host
+* 
 
 ***
 ## Labs
