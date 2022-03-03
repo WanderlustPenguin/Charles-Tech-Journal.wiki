@@ -1,3 +1,9 @@
 * Increment: the amount a network address goes up by i.e. increment of 0.0.4.0 192.165.0.0 ->192.165.3.255
 * increments are the amount the network decreases by each time, see week 6 notes
 * broadcast address= the network address + increment -0.0.0.1
+
+
+***
+Lab
+* to connect routers with DCE you need to use static, name the networks behind the other router, give the other router as the next hop, and then test
+* if a router won't connect to a subnet on another router after being told where to go with static, delete the static and remake it, you may have messed up the message
