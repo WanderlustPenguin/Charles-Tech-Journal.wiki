@@ -29,7 +29,8 @@
 * [[ Week 6 Notes]]
 ***
 ## Week 7
-* 2/28/22 thirteenth class.
+* 2/28/22 thirteenth class. performed lab 12.
+* 3/3/22 fourteenth class.
 * [[ Week 7 Notes]]
 
 ## * [[course notes]]
