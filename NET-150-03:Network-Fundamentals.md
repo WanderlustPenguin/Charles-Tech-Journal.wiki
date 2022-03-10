@@ -32,6 +32,10 @@
 * 2/28/22 thirteenth class. performed lab 12.
 * 3/3/22 fourteenth class.
 * [[ Week 7 Notes]]
+***
+## Week 8
+* 3/7/22 Fourteenth Class. Midterm.
+*[[ Week 8 Notes]]
 
 ## * [[course notes]]
 ## * [[Commands]]
