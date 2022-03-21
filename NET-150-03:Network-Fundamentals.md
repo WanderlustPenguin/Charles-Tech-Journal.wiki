@@ -38,7 +38,8 @@
 *[[ Week 8 Notes]]
 ***
 ## Week 9
-3/21/22 Fifteenth Class.
+* 3/21/22 Fifteenth Class.
+* [[ Week 9 Notes]]
 
 ## * [[course notes]]
 ## * [[Commands]]
