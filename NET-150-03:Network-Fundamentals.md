@@ -36,6 +36,9 @@
 ## Week 8
 * 3/7/22 Fourteenth Class. Midterm.
 *[[ Week 8 Notes]]
+***
+## Week 9
+3/21/22 Fifteenth Class.
 
 ## * [[course notes]]
 ## * [[Commands]]
