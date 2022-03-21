@@ -9,3 +9,8 @@ command+click lets you place multiple
 * ensure ports are on in the router when using it, findable in config
 * in view you can set it so you always see the label of ports that are connected
 * To connect with a router you need to make sure all the devices have the correct default gateway that matches the router port, and an appropriate IP address.
+
+
+* enable- enables manual on cisco
+* config- enables configuring on cisco
+* ip route (network address) (subnet mask) (next hop) (next hop) add hops until reaching destination network- manually adding to routing table, will let you know if you failed
