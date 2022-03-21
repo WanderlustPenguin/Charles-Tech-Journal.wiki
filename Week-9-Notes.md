@@ -1,0 +1,20 @@
+## Lectures
+* Routers are devices that transport packets between networks
+* equivalent to post offices
+* routers inspect layer 3 packets based on IP address
+* routing tables require the routes for the network ID
+* routers only need Manuel input on routing tables for networks they are not directly connected to
+* you tell routers what other routers they need to go through to reach a network
+* routing tables need; network address, subnet mask, next router hop to reach network, which physical interface it uses to reach that router
+* Need network address to reach network ID
+* static routers need to account for every network not directly attached to router
+* static routers have one protocol to remember
+* static routes are inside the organization 15-20 routers
+* each router path is an individual network
+* 
+***
+
+## commands
+* enable- enables manual on cisco
+* config- enables configuring on cisco
+* ip route (network address) (subnet mask) (next hop) (next hop) add hops until reaching destination network- manually adding to routing table, will let you know if you failed
