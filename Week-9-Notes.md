@@ -11,10 +11,12 @@
 * static routers are more secure and take less bandwidth
 * static routes are inside the organization 15-20 routers
 * each router path is an individual network
-* 
 ***
 ## Labs
-if you get "inconsistent address and mask" find the closest free zero, unless you cannot due to other constraints
+* if you get "inconsistent address and mask" find the closest free zero, unless you cannot due to other constraints
+* Routing tables are very helpful when setting up static router connections
+* edge routers connect networks in different areas rather than interconnect subnetworks in the same area
+***
 
 ## commands
 * enable- enables manual on cisco
