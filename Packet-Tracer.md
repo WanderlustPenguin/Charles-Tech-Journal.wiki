@@ -13,6 +13,6 @@ command+click lets you place multiple
 
 * enable- enables manual on cisco
 * config terminal- enables configuring on cisco
-* ip route (network address) (subnet mask)- manually adding to routing table, will let you know if you failed and how
+* ip route (network address) (subnet mask) (next hop)- manually adding to routing table, will let you know if you failed and how
 * show ip route- shows the connected networks, how they are connected, and the connecting port
 * exit- backs out of the current setting i.e. leaving the config setting back to normal command inputs
