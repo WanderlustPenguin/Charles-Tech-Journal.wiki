@@ -8,7 +8,7 @@
 * routing tables need; network address, subnet mask, next router hop to reach network, which physical interface it uses to reach that router
 * Need network address to reach network ID
 * static routers need to account for every network not directly attached to router
-* static routers have one protocol to remember
+* static routers are more secure and take less bandwidth
 * static routes are inside the organization 15-20 routers
 * each router path is an individual network
 * 
