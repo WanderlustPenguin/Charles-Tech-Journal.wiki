@@ -13,6 +13,8 @@
 * each router path is an individual network
 * 
 ***
+## Labs
+if you get "inconsistent address and mask" find the closest free zero, unless you cannot due to other constraints
 
 ## commands
 * enable- enables manual on cisco
