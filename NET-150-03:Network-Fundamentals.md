@@ -40,7 +40,10 @@
 ## Week 9
 * 3/21/22 Fifteenth Class.
 * [[ Week 9 Notes]]
-
+***
+## Week 10
+* 3/28/22 Sixteenth Class.
+* [[ Week 10 Notes]]
 ## * [[course notes]]
 ## * [[Commands]]
 ## * [[Networking Essentials]]
