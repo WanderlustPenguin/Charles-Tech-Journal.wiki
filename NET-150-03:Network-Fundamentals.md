@@ -43,7 +43,7 @@
 ***
 ## Week 10
 * 3/28/22 Sixteenth Class. Dynamic networking
-* 3/31/22 Seventeenth Class. 
+* 3/31/22 Seventeenth Class. VLAN
 * [[ Week 10 Notes]]
 ***
 
