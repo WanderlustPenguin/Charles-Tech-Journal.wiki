@@ -38,12 +38,15 @@
 *[[ Week 8 Notes]]
 ***
 ## Week 9
-* 3/21/22 Fifteenth Class.
+* 3/21/22 Fifteenth Class. Static Networking
 * [[ Week 9 Notes]]
 ***
 ## Week 10
-* 3/28/22 Sixteenth Class.
+* 3/28/22 Sixteenth Class. Dynamic networking
+* 3/31/22 Seventeenth Class. 
 * [[ Week 10 Notes]]
+***
+
 ## * [[course notes]]
 ## * [[Commands]]
 ## * [[Networking Essentials]]
