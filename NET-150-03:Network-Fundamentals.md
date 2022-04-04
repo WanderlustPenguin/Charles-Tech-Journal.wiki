@@ -46,6 +46,9 @@
 * 3/31/22 Seventeenth Class. VLAN
 * [[ Week 10 Notes]]
 ***
+## Week 11
+* 4/4/22 Eighteenth Class. VLAN
+* [[ Week 11 Notes]]
 
 ## * [[course notes]]
 ## * [[Commands]]
