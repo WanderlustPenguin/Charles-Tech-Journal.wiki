@@ -15,8 +15,8 @@
 * tag based: information gets tagged by switches so every switch can identify what it is and put it on it's own LAN
 * port based: separating things into smaller networks based on what port the device is plugged into on a switch 1-12 are VLAN/Network A, 13-24 are VLAN/Network B, each VLAN only shows the interaction of that, one downside is increased switch maintenance and therefore router maintenance
 * VLAN: separating networks, creating a network within a network, can make any IP address you want in a VLAN
-VLAN database: located on a switch, used to make VLAN, add number and description, 
-to connect PCs to VLAN: go to each port, hit the number across from the access button, and select the number VLAN you want that port to access
+* VLAN database: located on a switch, used to make VLAN, add number and description
+* to connect PCs to VLAN: go to each port, hit the number across from the access button, and select the number VLAN you want that port to access
 * Change a gigabit port from access to trunk, and then a connection can be made between different VLANs
 * by using trunk ports and switches you can avoid using any routers besides accessing the internet, regardless of how many smaller networks you make
 ***
