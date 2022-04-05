@@ -35,7 +35,7 @@
 ***
 ## Week 8
 * 3/7/22 Fourteenth Class. Midterm.
-*[[ Week 8 Notes]]
+* [[ Week 8 Notes]]
 ***
 ## Week 9
 * 3/21/22 Fifteenth Class. Static Networking
@@ -47,7 +47,7 @@
 * [[ Week 10 Notes]]
 ***
 ## Week 11
-* 4/4/22 Eighteenth Class. VLAN
+* 4/4/22 Eighteenth Class. VLAN. Lab
 * [[ Week 11 Notes]]
 
 ## * [[course notes]]
