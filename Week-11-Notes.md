@@ -13,3 +13,7 @@
 
 ***
 ## Labs
+* Interface (port type letters/x/x.(intended VLAN number))- enter VLAN configuration mode
+* encapsulation dot1q vlan_id- needed to add addresses
+* ip add (address) (subnet)- adds VLAN address
+* show ip interface brief- done on normal router command level, shows IP addresses including the VLAN addresses
