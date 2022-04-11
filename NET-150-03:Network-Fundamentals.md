@@ -49,6 +49,9 @@
 ## Week 11
 * 4/4/22 Eighteenth Class. VLAN. Lab
 * [[ Week 11 Notes]]
+***
+## Week 12
+* [[ Week 12 Notes]]
 
 ## * [[course notes]]
 ## * [[Commands]]
