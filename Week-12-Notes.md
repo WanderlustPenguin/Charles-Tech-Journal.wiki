@@ -1,4 +1,6 @@
 ## Lectures
+* port based VLANs are easiest
+* 
 ***
 ## Lab
 * SSID=network name
