@@ -51,6 +51,7 @@
 * [[ Week 11 Notes]]
 ***
 ## Week 12
+* 4/14/22 Nineteenth Class.
 * [[ Week 12 Notes]]
 
 ## * [[course notes]]
