@@ -2,4 +2,4 @@
 * 8/29/22 First class. we went over what the class will entail
 * 9/1/22 Second class. downloaded VM machines on computers for lab 1
 * [[SYS-140:Lab 1 Notes]]
-* [[SYS-140:Week 1 Notes]]
+* [[SYS-140:Week 1 reading]]
