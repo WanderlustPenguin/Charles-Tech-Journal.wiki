@@ -1,1 +1,18 @@
- m
+https://medium.com/coderscorner/number-systems-decimal-binary-octal-and-hexadecimal-5e567e55ab28 
+This reading serves as an introduction to different number systems. It gives a brief overview of how number systems work in general, and gives some examples of different systems such as the octodecimal(8 digits) and hexadecimal(10 digits and 6 characters) systems. It also covers how to read different number systems, first starting with the decimal system used in day to day life, and then shifting to binary. To read binary you need to remember that each number place is worth twice as much as the one to its right, i.e. 1,1,0= 6. 
+
+This reading was helpful. I’ve been struggling with binary because I’ve been trying to read it without understanding how the places worked, but this reading gave a clear explanation of how the places worked for binary numbers. It also helped better explain how octodecimal worked with its explanation of number systems. 
+
+https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a 
+This reading served as an introduction to the hexadecimal system. It did not explain things to the extent I hoped. There was an explanation of how to convert hexadecimal to binary, which was helpful, but not an explanation of how to convert it to the decimal system. Does 1F=16? It seems like that might be the case, but I’d appreciate more clarity.
+ 
+The lack of clarity in this reading was irksome. The first reading had a decent amount of information in it, but this one is much shorter. It also completely ignores the decimal system, presumably because it assumes people already know how to convert from one to the other. I dislike making assumptions on how things work though, so I’d appreciate an actual explanation.
+https://medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87 
+This reading focused on signed and unsigned numbers. Computers use words, a specific length of binary numbers that the computer can read at once. It seems that signed numbers might take up all of the word length, while unsigned numbers are unique lengths and values. I don’t actually know the difference between the two as it wasn’t explained in a way I understood. All words prioritize numbers going from left to right, with the leftmost number being the most significant bit. When the most significant bit, or sign bit, is 1 the number is negative. The sign bit being 0 however, means the number is positive. To convert an unsigned number to a signed number you need to add 0s to the left until you’ve reached the computer word length.
+
+This reading seemed directed at someone who already understood something that I don’t know. What makes that more annoying is that I don’t even know what it is I don’t know. One of the things I don’t understand is the wbits, unless that's supposed to stand for word bit, in which case my issue just comes back to not understanding the difference between signed and unsigned bits. I can almost understand how they work, I’d just prefer an actual explanation to prevent me working off of an incorrect assumption.
+
+https://www.youtube.com/watch?v=LpuPe81bc2w
+This reading explained additional number systems, and how number systems work in general. It also included an easy way to convert binary numbers to the decimal system. The former is informative regarding the random strings of numbers and letters on some websites, while the latter will be helpful in class and for deciphering values related to computers and networks.
+
+The section focusing on explaining number systems seems less immediately useful for this class than the binary. As mentioned with the first reading, binary numbers are tricky for me to figure out, so these readings have been very helpful. The information on number systems was also interesting to learn about. It was also interesting to learn about how base-8 and base-12 are better systems to use in day to day life, which I hadn’t realized.
