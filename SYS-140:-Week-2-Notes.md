@@ -7,3 +7,4 @@
 * hexadecimal system used to make it easier to compress large numbers into smaller space
 * ex. 2D, (2*16)+D(13)=45
 * 110= 1110 decimal, 10 binary, 272 hexadecimal. need to know what you're working with
+* generally, 0x(number)= hexadecimal system
