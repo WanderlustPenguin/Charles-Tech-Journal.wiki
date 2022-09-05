@@ -1,4 +1,7 @@
 * bit- one binary digit
 * nibble- 4 binary digit
 * byte- 8 binary digit
-* 
+* each binary number is a column
+* ex. 32 column, 16 column, 8 column, 4 column, 2 column, 1 column
+* numbers to 0th power is one for some reason in this case. teach doesn't know
+* hexadecimal system used to make it easier to compress large numbers into smaller space
