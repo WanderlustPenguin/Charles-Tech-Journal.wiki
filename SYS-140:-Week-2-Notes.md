@@ -5,3 +5,5 @@
 * ex. 32 column, 16 column, 8 column, 4 column, 2 column, 1 column
 * numbers to 0th power is one for some reason in this case. teach doesn't know
 * hexadecimal system used to make it easier to compress large numbers into smaller space
+* ex. 2D, (2*16)+D(13)=45
+* 110= 1110 decimal, 10 binary, 272 hexadecimal. need to know what you're working with
