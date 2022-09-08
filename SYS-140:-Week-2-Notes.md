@@ -12,5 +12,6 @@
 * And gate- both need to be on for it to be on
 * Or gate- one or both need to be on for it to be on
 * XOR gate- if one is on, it is on, if both are on or off, it is off
+* signed bits- 1 is negative, 0 is positive
 
-*signed bits- 1 is negative, 0 is positive
+*[[ Hex Editor Lab]]
