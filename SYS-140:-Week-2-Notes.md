@@ -14,4 +14,4 @@
 * XOR gate- if one is on, it is on, if both are on or off, it is off
 * signed bits- 1 is negative, 0 is positive
 
-*[[ Hex Editor Lab]]
+* [[ Hex Editor Lab]]
