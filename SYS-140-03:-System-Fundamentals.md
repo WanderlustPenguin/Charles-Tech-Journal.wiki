@@ -7,5 +7,5 @@
 ## Week 2
 * 9/
 * 9/8/22
-* [[SYS-140:Week 2 reading]]
+* [[SYS-140:Week 2 Notes]]
 * [[ Hex Editor Lab]]
