@@ -3,3 +3,9 @@
 * 9/1/22 Second class. downloaded VM machines on computers for lab 1
 * [[SYS-140:Lab 1 Notes]]
 * [[SYS-140:Week 1 reading]]
+***
+## Week 2
+* 9/
+* 9/8/22
+* [[SYS-140:Week 2 reading]]
+* [[ Hex Editor Lab]]
