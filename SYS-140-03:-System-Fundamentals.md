@@ -5,7 +5,8 @@
 * [[SYS-140:Week 1 reading]]
 ***
 ## Week 2
-* 9/
-* 9/8/22
+* 9/5/22: Third class. Data Type conversions
+* 9/8/22: Fourth class. hex editor lab
 * [[SYS-140: Week 2 Notes]]
 * [[SYS-140: Hex Editor Lab]]
+* [[SYS-140:Week 2 reading]]
