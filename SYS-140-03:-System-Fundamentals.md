@@ -10,3 +10,7 @@
 * [[SYS-140: Week 2 Notes]]
 * [[SYS-140: Hex Editor Lab]]
 * [[SYS-140:Week 2 reading]]
+***
+## Week 3
+9/12/22: fifth class. 
+* [[SYS 140: lab 2 notes]]
