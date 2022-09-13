@@ -14,3 +14,4 @@
 ## Week 3
 9/12/22: fifth class. 
 * [[SYS 140: lab 2 notes]]
+* [[SYS 140: week 3 reading]]
