@@ -16,4 +16,4 @@
 9/15/22: sixth class. motherboard hardware lab
 * [[SYS 140: lab 2 notes]]
 * [[SYS 140: week 3 reading]]
-* [[SYS 140: hardware lab notes]]
+* [[SYS 140: CPU and motherboard lab notes]]
