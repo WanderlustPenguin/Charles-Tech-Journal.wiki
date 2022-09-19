@@ -12,8 +12,13 @@
 * [[SYS-140:Week 2 reading]]
 ***
 ## Week 3
-9/12/22: fifth class. Some notes and a lab
-9/15/22: sixth class. motherboard hardware lab
+* 9/12/22: fifth class. Some notes and a lab
+* 9/15/22: sixth class. motherboard hardware lab
 * [[SYS 140: lab 2 notes]]
 * [[SYS 140: week 3 reading]]
 * [[SYS 140: CPU and motherboard lab notes]]
+***
+## Week 4
+* 9/19/22: seventh class. did a processor lab
+
+* [[SYS 140: Processor Lab notes]]
