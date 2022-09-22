@@ -20,5 +20,6 @@
 ***
 ## Week 4
 * 9/19/22: seventh class. did a processor lab
-
+* 9/22/22: eight class. did a command/memory volatility examination lab
 * [[SYS 140: Processor Lab notes]]
+* [[SYS 140: Volatility Lab notes]]
