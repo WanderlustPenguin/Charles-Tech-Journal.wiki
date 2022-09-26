@@ -23,3 +23,4 @@
 * 9/22/22: eight class. did a command/memory volatility examination lab
 * [[SYS 140: Processor Lab notes]]
 * [[SYS 140: Volatility Lab notes]]
+* [[SYS 140: Week 4 reading]]
