@@ -24,3 +24,7 @@
 * [[SYS 140: Processor Lab notes]]
 * [[SYS 140: Volatility Lab notes]]
 * [[SYS 140: Week 4 reading]]
+***
+## Week 5
+* 9/26/22 ninth class. RAID lab
+* [[SYS 140: RAID Lab notes]]
