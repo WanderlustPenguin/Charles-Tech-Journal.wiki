@@ -27,4 +27,6 @@
 ***
 ## Week 5
 * 9/26/22 ninth class. RAID lab
+* 9/29/22 tenth class. Drives and partitions lab
 * [[SYS 140: RAID Lab notes]]
+* [[SYS 140: Drives and Partitions Lab notes]]
