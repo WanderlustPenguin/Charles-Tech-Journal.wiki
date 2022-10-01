@@ -30,3 +30,4 @@
 * 9/29/22 tenth class. Drives and partitions lab
 * [[SYS 140: RAID Lab notes]]
 * [[SYS 140: Drives and Partitions Lab notes]]
+* [[SYS 140: Week 5 reading]]
