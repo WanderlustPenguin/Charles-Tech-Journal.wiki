@@ -4,3 +4,4 @@
 * the best stuff is very expensive
 * choose power source last, when you know the power consumption
 * Video Card=Graphics Card
+* Parts can be incredibly specific, and can be quite different even with similar names, pay attention if there’s a specific one wanted
