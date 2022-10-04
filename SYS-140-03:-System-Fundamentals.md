@@ -31,3 +31,7 @@
 * [[SYS 140: RAID Lab notes]]
 * [[SYS 140: Drives and Partitions Lab notes]]
 * [[SYS 140: Week 5 reading]]
+***
+## Week 6
+* 10/3/22 eleventh class. Computer creation lab
+* [[SYS 140: Computer Creation Lab]]
