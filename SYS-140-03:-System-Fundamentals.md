@@ -35,3 +35,4 @@
 ## Week 6
 * 10/3/22 eleventh class. Computer creation lab
 * [[SYS 140: Computer Creation Lab]]
+* [[SYS 140: Week 6 reading
