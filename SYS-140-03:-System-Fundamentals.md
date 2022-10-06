@@ -34,5 +34,7 @@
 ***
 ## Week 6
 * 10/3/22 eleventh class. Computer creation lab
+* 10/6/22 twelfth class. Hardware Lab
 * [[SYS 140: Computer Creation Lab]]
+* [[SYS 140: Hardware Lab]]
 * [[SYS 140: Week 6 reading]]
