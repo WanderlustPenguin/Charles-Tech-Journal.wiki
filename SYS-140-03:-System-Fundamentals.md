@@ -38,3 +38,7 @@
 * [[SYS 140: Computer Creation Lab]]
 * [[SYS 140: Hardware Lab]]
 * [[SYS 140: Week 6 reading]]
+***
+## Week 7
+* 10/17/22 thirteenth class. Administration tools lab
+* [[SYS 140: Systems Administration Tools Lab]]
