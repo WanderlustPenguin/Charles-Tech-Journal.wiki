@@ -41,4 +41,7 @@
 ***
 ## Week 7
 * 10/17/22 thirteenth class. Administration tools lab
+* 10/20/22 fourteenth class. task scheduler and event viewer lab
 * [[SYS 140: Systems Administration Tools Lab]]
+* [[SYS 140: Task Scheduler & Event Viewer Lab]]
+* No Reading
