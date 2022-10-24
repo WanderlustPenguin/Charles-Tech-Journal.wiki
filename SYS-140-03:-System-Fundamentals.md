@@ -45,3 +45,7 @@
 * [[SYS 140: Systems Administration Tools Lab]]
 * [[SYS 140: Task Scheduler & Event Viewer Lab]]
 * No Reading
+***
+## Week 8
+* 10/24/22 fifteenth class. I/O lab
+* [[SYS 140: I/O Lab]]
