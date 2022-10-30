@@ -51,3 +51,4 @@
 * 10/27/22 sixteenth class. Linux I/O lab
 * [[SYS 140: I/O Lab]]
 * [[SYS 140: Linux I/O lab]]
+* [[SYS 140: Week 8 reading questions]]
