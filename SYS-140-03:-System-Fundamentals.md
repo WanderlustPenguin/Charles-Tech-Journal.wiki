@@ -52,3 +52,7 @@
 * [[SYS 140: I/O Lab]]
 * [[SYS 140: Linux I/O lab]]
 * [[SYS 140: Week 8 reading questions]]
+***
+## Week 9
+* 10/31/22 seventeenth class. Networking lab
+* [[SYS 140: Networking Lab 1)
