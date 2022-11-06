@@ -58,3 +58,4 @@
 * 11/4/22 eighteenth class. I/O lab
 * [[SYS 140: Networking Lab 1]]
 * [[SYS 140: I O Lab]]
+* [[SYS 140: Week 9 reading]]
