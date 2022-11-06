@@ -56,4 +56,5 @@
 ## Week 9
 * 10/31/22 seventeenth class. Networking lab
 * 11/4/22 eighteenth class. I/O lab
-* [[SYS 140: Networking Lab 1)
+* [[SYS 140: Networking Lab 1]]
+* [[SYS 140: I O Lab]]
