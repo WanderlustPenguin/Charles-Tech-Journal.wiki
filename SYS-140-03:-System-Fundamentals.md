@@ -59,3 +59,7 @@
 * [[SYS 140: Networking Lab 1]]
 * [[SYS 140: I O Lab]]
 * [[SYS 140: Week 9 reading]]
+***
+## Week 10
+* 11/7/22 nineteenth class. Scripting lab
+* [[SYS 140: Scripting lab]]
