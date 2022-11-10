@@ -62,4 +62,6 @@
 ***
 ## Week 10
 * 11/7/22 nineteenth class. Scripting lab
+* 11/10/22 twentieth class. scripting lab 2
 * [[SYS 140: Scripting lab]]
+* [[SYS 140: Scripting lab 2]]
