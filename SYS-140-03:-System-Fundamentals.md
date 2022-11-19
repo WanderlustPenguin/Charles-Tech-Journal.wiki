@@ -65,7 +65,7 @@
 * 11/10/22 twentieth class. scripting lab 2
 * [[SYS 140: Scripting lab]]
 * [[SYS 140: Scripting lab 2]]
-
+* [[SYS 140: Week 10 reading]]
 ***
 ## Week 11
 * 11/17/22 twenty-first class. linux lab
