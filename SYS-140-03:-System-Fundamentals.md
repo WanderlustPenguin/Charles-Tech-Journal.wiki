@@ -70,3 +70,7 @@
 ## Week 11
 * 11/17/22 twenty-first class. linux lab
 * [[SYS 140: Week 11 reading]]
+***
+## Week 12
+* 11/28/22 twenty-second class. password cracking lab
+* [[SYS 140: Password Cracking lab]]
