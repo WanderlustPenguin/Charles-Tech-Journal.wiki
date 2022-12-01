@@ -73,4 +73,6 @@
 ***
 ## Week 12
 * 11/28/22 twenty-second class. password cracking lab
+* 12/1/22 twenty-third class. analyzing network traffic lab
 * [[SYS 140: Password Cracking lab]]
+* [[SYS 140: Network Traffic lab]]
