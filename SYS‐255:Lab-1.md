@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=chi8JYeoYWk
 
 ***
 
-##WKS01
+## WKS01
 
 * Set WKS01 to be on LAN connection only in Vsphere
 
