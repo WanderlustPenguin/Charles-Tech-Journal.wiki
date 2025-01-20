@@ -3,10 +3,10 @@ https://www.youtube.com/watch?v=chi8JYeoYWk
 
 ## FW01
 * Set up fw01 to connect to both LAN and WAN in vsphere (actions)
-![](C:\Users\CTW\Downloads\Lab 1 notes.zip\images)
+
 * Upon bootup, type 1 to start process of activating interfaces then type 2 to begin setting the ip addresses for the interfaces
 (WAN ip set as 10.0.17.118/24, with upstream gateway of 10.0.17.2) (LAN ip set as 10.0.5.2, no upstream gateway)
-
+![](C:\Users\CTW\Downloads\Lab 1 notes.zip\images)
 
 ***
 
