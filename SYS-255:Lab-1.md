@@ -28,8 +28,6 @@ https://www.youtube.com/watch?v=chi8JYeoYWk
 
 ## New/Important Terms
 
-* I was unfamiliar with the configuration and setup processes for interfaces. Prior to this class, I primarily worked with networks and devices that were either already configured, or which didn’t need to be.
-
 * pfsense- open source firewall
 
 * Default Gateway- the device that connects a network to other networks/ the internet
