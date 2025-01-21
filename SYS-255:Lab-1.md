@@ -28,8 +28,8 @@ https://www.youtube.com/watch?v=chi8JYeoYWk
 
 ## New/Important Terms
 
-* pfsense- open source firewall
+* pfsense- open source firewall software. Released in 2006. -https://media.ccc.de/v/denog10-22-opnsense-the-open-firewall-for-your-datacenter#t=130
 
-* Default Gateway- the device that connects a network to other networks/ the internet
+* Default Gateway- the device that connects a network to other networks/ the internet. -https://www.geeksforgeeks.org/default-gateway-in-networking/
 
-* Upstream Gateway- a device given priority to serve as a default gateway
+* Upstream Gateway- a device given priority to serve as a default gateway. -https://docs.opnsense.org/manual/gateways.html
