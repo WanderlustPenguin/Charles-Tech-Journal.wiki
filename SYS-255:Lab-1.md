@@ -23,3 +23,15 @@ https://www.youtube.com/watch?v=chi8JYeoYWk
 * use web browser to go to 10.0.5.2 (pfsense), login is admin, pfsense
 
 * set up pfsense. hostname fw1-charlie, domain charlie.local, override DNS on, Block Bogon networks on
+
+***
+
+## New/Important Terms
+
+* I was unfamiliar with the configuration and setup processes for interfaces. Prior to this class, I primarily worked with networks and devices that were either already configured, or which didn’t need to be.
+
+* pfsense- open source firewall
+
+* Default Gateway- the device that connects a network to other networks/ the internet
+
+* Upstream Gateway- a device given priority to serve as a default gateway
