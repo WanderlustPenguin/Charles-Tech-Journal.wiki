@@ -14,11 +14,15 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 
 * set system name-server 10.0.17.2 sets the gateway and DNS to the firewall
 
+***
+
 * configure forwarding from DMZ to WAN
 * set nat source rule 10 decription "NAT from DMZ to WAN"
 * set nat source rule 10 outbound-interface eth0
 * set nat source rule 10 source address 172.16.50.0/29
 * set nat source rule 10 translation address masquerade
+
+***
 
 * configure DNS forwarding
 * set service dns forwarding listening-address 172.16.50.2
@@ -27,7 +31,7 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 
 * set up log forwarding
 * set system syslog host 172.16.50.5 facility all level info
-
+***
 * set up firewall to work with logger
 * set firewall name WAN-to-DMZ rule 10 action accept
 * set firewall name WAN-to-DMZ rule 10 source address 10.0.17.26
