@@ -106,5 +106,7 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 ## New 
 
 * network configuration commands, crucial for ensuring the devices are accurate
+
 * using terminal rather than gui fixes a large portion of hard to resolve problems
-* 
+
+* /etc/sysconfig/network-scripts/ifcfg-ens192 allows direct editing of network information
