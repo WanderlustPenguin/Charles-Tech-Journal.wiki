@@ -6,7 +6,7 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 
 * set up in terminal: /etc/netplan/01-netcf.yaml
 
-![](C:\Users\CTW\Downloads\Lab 1 notes.zip\images)
+C:\Users\CTW\Downloads\Lab 1 notes\images\image44.png
 
 ***
 ## RW01
