@@ -28,7 +28,12 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 * set up log forwarding
 * set system syslog host 172.16.50.5 facility all level info
 
-* 
+* set up firewall to work with logger
+* set firewall name WAN-to-DMZ rule 10 action accept
+* set firewall name WAN-to-DMZ rule 10 source address 10.0.17.26
+* set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3
+* set firewall name WAN-to-DMZ rule 10 protocol tcp
+* set firewall name WAN-to-DMZ rule 10 port 80
 
 ***
 ## RW01
@@ -46,7 +51,30 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 ***
 ## WEB01
 
+* Sudo nano /etc/sysconfig/network-scripts/ifcfg-ens192 opens up network setup, change settings to picture (also not included)
+
+* httpd installation
+* yum install httpd
+* Sudo systemctl start httpd
+* Sudo stsremctl enable httpd
+
+* set up ports
+* sudo firewall-cmd --permanent --add-service=http
+* sudo firewall-cmd --permanent --add-service=https
+* sudo firewall-cmd --permanent --add-port=514/tcp
+* sudo firewall-cmd --permanent --add-port=514/udp
+* sudo firewall-cmd --reload
+* sudo firewall-cmd --list-all public
+
+* RSYS
+* sudo tum install -y rsyslog
+* sudo nano/etc/rsyslog.d/sec350.conf
+* user.notice @172.16.50.5:514
 
 
 ***
 ## LOG01
+
+
+***
+## New Terms
