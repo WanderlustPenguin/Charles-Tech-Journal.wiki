@@ -49,6 +49,7 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 * go to network connection, address 10.0.17.26, netmask /24, default gateway 10.0.17.126, DNS 10.17.0.2
 
 * set up in terminal: /etc/netplan/01-netcf.yaml, then edit in the info in the picture (picture not included in github)
+* sudo systemctl restart NetworkManager
 
 * ssh charlie@(ip) lets you ssh into other devices
 
@@ -78,10 +79,32 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 * sudo nano/etc/rsyslog.d/sec350.conf
 * user.notice @172.16.50.5:514
 
-
 ***
 ## LOG01
 
+* set up in terminal: /etc/netplan/01-netcf.yaml, then edit in the info in the picture (picture not included in github)
+* sudo systemctl restart NetworkManager
 
 ***
-## New Terms
+
+* set up RSYS
+* sudo tum install -y rsyslog
+* sudo systemctl enable --now rsyslog
+* sudo nano /etc/rsyslog.conf
+* uncomment udp and tcp
+* sudo firewall-cmd --permanent --add-service=http
+* sudo firewall-cmd --permanent --add-service=https
+* sudo firewall-cmd --permanent --add-port=514/tcp
+* sudo firewall-cmd --permanent --add-port=514/udp
+* sudo firewall-cmd --reload
+
+***
+
+* sudo tail /var/log/messages brings up logs
+
+***
+## New 
+
+* network configuration commands, crucial for ensuring the devices are accurate
+* using terminal rather than gui fixes a large portion of hard to resolve problems
+* 
