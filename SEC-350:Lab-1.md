@@ -62,6 +62,8 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 * Sudo systemctl start httpd
 * Sudo stsremctl enable httpd
 
+***
+
 * set up ports
 * sudo firewall-cmd --permanent --add-service=http
 * sudo firewall-cmd --permanent --add-service=https
@@ -69,6 +71,7 @@ Walkthrough: https://youtu.be/JxH-qxOjzS0?si=pj51JAmTEfWI4tMO
 * sudo firewall-cmd --permanent --add-port=514/udp
 * sudo firewall-cmd --reload
 * sudo firewall-cmd --list-all public
+***
 
 * RSYS
 * sudo tum install -y rsyslog
