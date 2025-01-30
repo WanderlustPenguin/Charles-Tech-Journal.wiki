@@ -3,3 +3,5 @@
 * [[SYS 255:Lab 1]]
 ***
 ## Week 2
+* 1/23/25- Second class. DNS lab
+* [[SYS 255:Lab 2]]
