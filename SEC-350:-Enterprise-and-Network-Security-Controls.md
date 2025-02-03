@@ -3,3 +3,5 @@
 * [[SEC 350:Lab 1]]
 ***
 ## Week 2
+* 1/27/25- second class, time and logger 2
+* [[SEC 350:Lab 2.1]]
