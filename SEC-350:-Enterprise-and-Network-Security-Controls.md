@@ -7,7 +7,7 @@
 * [[SEC 350:Lab 2.1]]
 * [[SEC 350:Lab 2.2]]
 ***
-## Week 2
+## Week 3
 * 2/3/25- Third class, new network and wazuh setup
 * [[SEC 350:Lab 3.1]]
 * [[SEC 350:Lab 3.2]]
