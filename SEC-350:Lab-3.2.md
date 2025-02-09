@@ -3,6 +3,8 @@
 * setup wazuh server- sudo bash ./wazuh-install.sh -i -o -a
 * download tool for password editing- wget wazuh-passwords-tool.sh https://packages.wazuh.com/4.10/wazuh-passwords-tool.sh
 * change password- sudo bash ./wazuh-passwords-tool.sh -u (username) -p (new password)
+* systemctl restart wazuh-dashboard
+* systemctl restart filebeat
 ***
 ## Agent Installation
 * discover proper script to use using dashboard, management, agents
