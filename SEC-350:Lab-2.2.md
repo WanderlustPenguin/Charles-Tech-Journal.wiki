@@ -16,6 +16,5 @@
 * authpriv.* @172.16.50.5
 ***
 * new logger location is  ls -lR –color /var/log/remote-syslog/
-* 
 
 * .d means directory, add a / and write more to create a usable file within the directory
