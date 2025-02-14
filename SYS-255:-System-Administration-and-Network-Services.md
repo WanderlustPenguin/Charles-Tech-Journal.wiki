@@ -5,3 +5,7 @@
 ## Week 2
 * 1/23/25- Second class. DNS lab
 * [[SYS 255:Lab 2]]
+***
+## Week 2
+* 1/30/25- third class. snowed out
+* [[SYS 255:Lab 3]]
