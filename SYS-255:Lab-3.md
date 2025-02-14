@@ -14,3 +14,6 @@
 ***
 ## ad01
 set up is the same as for the other devices added to the domain
+***
+## wks01
+* might be unable to identify dhcp device as part of domain until restarted
