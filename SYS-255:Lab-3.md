@@ -1,4 +1,5 @@
 ## dhcp01
+* nmtui gives a helpful user interface
 * ip is 10.0.5.3/24
 * gateway is 10.0.5.2
 * DNS is 10.0.5.5
