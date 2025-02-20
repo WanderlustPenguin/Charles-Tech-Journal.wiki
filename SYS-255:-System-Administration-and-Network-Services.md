@@ -11,5 +11,5 @@
 * [[SYS 255:Lab 3]]
 * [[SYS 255:Lab 4]]
 * [[SYS 255: file permissions]]
-\* [[SYS 255: secure ssh]]
+* [[SYS 255: secure ssh]]
 ##
