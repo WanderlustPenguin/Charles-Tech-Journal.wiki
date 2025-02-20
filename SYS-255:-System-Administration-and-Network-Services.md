@@ -9,3 +9,6 @@
 ## Week 2
 * 1/30/25- third class. snowed out
 * [[SYS 255:Lab 3]]
+* [[SYS 255:Lab 4]]
+* [[SYS 255: file permissions]]
+##
