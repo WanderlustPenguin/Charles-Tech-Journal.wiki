@@ -193,4 +193,7 @@ set system syslog global facility protocols level 'debug'
 set zone-policy zone LAN from MGMT firewall name 'MGMT-to-LAN'
 set zone-policy zone LAN interface 'eth0'
 set zone-policy zone MGMT from LAN firewall name 'LAN-to-MGMT'
-set zone-policy zone MGMT interface 'eth1'
+set zone-policy zone MGMT interface 'eth1' | |
+
+
+* show configuration commands
