@@ -1,7 +1,7 @@
  | First Header  | Second Header |
 | ------------- | ------------- |
-| firewall {
-    name DMZ-to-LAN {
+| firewall { |
+    name DMZ-to-LAN { |
         default-action drop
         enable-default-log
         rule 1 {
