@@ -1,300 +1,121 @@
  | First Header  | Second Header |
 | ------------- | ------------- |
-| firewall { |
-    name DMZ-to-LAN { |
-        default-action drop
-        enable-default-log
-        rule 1 {
-            action accept
-            state {
-                established enable
-                related enable
-            }
-        }
-        rule 15 {
-            action accept
-            description "wazuh communication from web01"
-            destination {
-                address 172.16.200.10
-                port 1514,1515
-            }
-            protocol tcp
-            source {
-                address 0.0.0.0/0
-            }
-        }
-    }
-    name DMZ-to-WAN {
-        default-action drop
-        enable-default-log
-        rule 1 {
-            action accept
-            state {
-                established enable
-            }
-        }
-    }
-    name LAN-to-DMZ {
-        default-action drop
-        enable-default-log
-        rule 1 {
-            action accept
-            description "allow wazuh to communicate with established connection"
-            state {
-                established enable
-                related enable
-            }
-        }
-        rule 10 {
-            action accept
-            description "allow http from lan to web01"
-            destination {
-                address 172.16.50.3
-                port 80,443
-            }
-            protocol tcp
-            source {
-                address 172.16.150.10
-            }
-        }
-        rule 11 {
-            action accept
-            description "allow ssh frommgmt01 to DMZ"
-            destination {
-                address 172.16.50.3
-                port 22
-            }
-            protocol tcp
-            source {
-                address 172.16.150.10
-            }
-        }
-        rule 15 {
-            action accept
-            description "allow DNS from LAN to DMZ"
-            destination {
-                port 53
-            }
-            protocol udp
-        }
-    }
-    name LAN-to-WAN {
-        default-action drop
-        rule 1 {
-            action accept
-            description "allow outbound traffic from LAN to WAN"
-            protocol all
-        }
-        rule 10 {
-            action accept
-            description "allow and log HTTP/HTTPS"
-            destination {
-                port 80,443
-            }
-            log enable
-            protocol tcp
-        }
-    }
-    name WAN-to-DMZ {
-        default-action drop
-        enable-default-log
-        rule 10 {
-            action accept
-            destination {
-                address 172.16.50.3
-                port 80
-            }
-            protocol tcp
-            source {
-                address 0.0.0.0/0
-            }
-        }
-    }
-    name WAN-to-LAN {
-        default-action drop
-        enable-default-log
-        rule 1 {
-            action accept
-            description "allow established connections to return"
-            state {
-                established enable
-                related enable
-            }
-        }
-    }
-}
-interfaces {
-    ethernet eth0 {
-        address 10.0.17.126/24
-        description SEC350-WAN
-        hw-id 00:50:56:a1:e1:51
-    }
-    ethernet eth1 {
-        address 172.16.50.2/29
-        description SEC350-DMZ
-        hw-id 00:50:56:a1:29:d8
-    }
-    ethernet eth2 {
-        address 172.16.150.2/24
-        description SEC350-LAN
-        hw-id 00:50:56:a1:24:e8
-    }
-    loopback lo {
-    }
-}
-nat {
-    source {
-        rule 10 {
-            description "NAT from DMZ to WAN"
-            outbound-interface eth0
-            source {
-                address 0.0.0.0
-            }
-            translation {
-                address masquerade
-            }
-        }
-        rule 11 {
-            description "NAT FROM LAN TO WAN"
-            outbound-interface eth0
-            source {
-                address 172.16.150.0/24
-            }
-            translation {
-                address masquerade
-            }
-        }
-        rule 12 {
-            description "NAT FROM MGMT TO WAN"
-            outbound-interface eth0
-            source {
-                address 172.16.200.0/28
-            }
-            translation {
-                address masquerade
-            }
-        }
-    }
-}
-protocols {
-    rip {
-        interface eth2 {
-        }
-        network 172.16.50.0/29
-    }
-    static {
-        route 0.0.0.0/0 {
-            next-hop 10.0.17.2 {
-            }
-        }
-        route 172.16.50.0/29 {
-            next-hop 172.16.50.2 {
-            }
-        }
-    }
-}
-service {
-    dns {
-        forwarding {
-            allow-from 172.16.50.0/29
-            allow-from 172.16.150.0/24
-            listen-address 172.16.20.2
-            listen-address 172.16.50.2
-            listen-address 172.16.150.2
-            system
-        }
-    }
-    ssh {
-        listen-address 0.0.0.0
-    }
-}
-system {
-    config-management {
-        commit-revisions 100
-    }
-    conntrack {
-        modules {
-            ftp
-            h323
-            nfs
-            pptp
-            sip
-            sqlnet
-            tftp
-        }
-    }
-    console {
-        device ttyS0 {
-            speed 115200
-        }
-    }
-    host-name fw1-charlie
-    login {
-        user vyos {
-            authentication {
-                encrypted-password ****************
-                plaintext-password ****************
-            }
-        }
-    }
-    name-server 10.0.17.2
-    ntp {
-        server time1.vyos.net {
-        }
-        server time2.vyos.net {
-        }
-        server time3.vyos.net {
-        }
-    }
-    syslog {
-        global {
-            facility all {
-                level info
-            }
-            facility protocols {
-                level debug
-            }
-        }
-    }
-}
-zone-policy {
-    zone DMZ {
-        from LAN {
-            firewall {
-                name LAN-to-DMZ
-            }
-        }
-        from WAN {
-            firewall {
-                name WAN-to-DMZ
-            }
-        }
-        interface eth1
-    }
-    zone LAN {
-        from DMZ {
-            firewall {
-                name DMZ-to-LAN
-            }
-        }
-        from WAN {
-            firewall {
-                name WAN-to-LAN
-            }
-        }
-        interface eth2
-    }
-    zone WAN {
-        from DMZ {
-            firewall {
-                name DMZ-to-WAN
-            }
-        }
-        from LAN {
-            firewall {
-                name LAN-to-WAN
-            }
-        }
-        interface eth0
-    }
-} | woe|
+| set firewall name DMZ-to-LAN default-action 'drop'
+set firewall name DMZ-to-LAN enable-default-log
+set firewall name DMZ-to-LAN rule 1 action 'accept'
+set firewall name DMZ-to-LAN rule 1 state established 'enable'
+set firewall name DMZ-to-LAN rule 1 state related 'enable'
+set firewall name DMZ-to-LAN rule 15 action 'accept'
+set firewall name DMZ-to-LAN rule 15 description 'wazuh communication from web01'
+set firewall name DMZ-to-LAN rule 15 destination address '172.16.200.10'
+set firewall name DMZ-to-LAN rule 15 destination port '1514,1515'
+set firewall name DMZ-to-LAN rule 15 protocol 'tcp'
+set firewall name DMZ-to-LAN rule 15 source address '0.0.0.0/0'
+set firewall name DMZ-to-WAN default-action 'drop'
+set firewall name DMZ-to-WAN enable-default-log
+set firewall name DMZ-to-WAN rule 1 action 'accept'
+set firewall name DMZ-to-WAN rule 1 state established 'enable'
+set firewall name LAN-to-DMZ default-action 'drop'
+set firewall name LAN-to-DMZ enable-default-log
+set firewall name LAN-to-DMZ rule 1 action 'accept'
+set firewall name LAN-to-DMZ rule 1 description 'allow wazuh to communicate with established connection'
+set firewall name LAN-to-DMZ rule 1 state established 'enable'
+set firewall name LAN-to-DMZ rule 1 state related 'enable'
+set firewall name LAN-to-DMZ rule 10 action 'accept'
+set firewall name LAN-to-DMZ rule 10 description 'allow http from lan to web01'
+set firewall name LAN-to-DMZ rule 10 destination address '172.16.50.3'
+set firewall name LAN-to-DMZ rule 10 destination port '80,443'
+set firewall name LAN-to-DMZ rule 10 protocol 'tcp'
+set firewall name LAN-to-DMZ rule 10 source address '172.16.150.10'
+set firewall name LAN-to-DMZ rule 11 action 'accept'
+set firewall name LAN-to-DMZ rule 11 description 'allow ssh frommgmt01 to DMZ'
+set firewall name LAN-to-DMZ rule 11 destination address '172.16.50.3'
+set firewall name LAN-to-DMZ rule 11 destination port '22'
+set firewall name LAN-to-DMZ rule 11 protocol 'tcp'
+set firewall name LAN-to-DMZ rule 11 source address '172.16.150.10'
+set firewall name LAN-to-DMZ rule 15 action 'accept'
+set firewall name LAN-to-DMZ rule 15 description 'allow DNS from LAN to DMZ'
+set firewall name LAN-to-DMZ rule 15 destination port '53'
+set firewall name LAN-to-DMZ rule 15 protocol 'udp'
+set firewall name LAN-to-WAN default-action 'drop'
+set firewall name LAN-to-WAN rule 1 action 'accept'
+set firewall name LAN-to-WAN rule 1 description 'allow outbound traffic from LAN to WAN'
+set firewall name LAN-to-WAN rule 1 protocol 'all'
+set firewall name LAN-to-WAN rule 10 action 'accept'
+set firewall name LAN-to-WAN rule 10 description 'allow and log HTTP/HTTPS'
+set firewall name LAN-to-WAN rule 10 destination port '80,443'
+set firewall name LAN-to-WAN rule 10 log 'enable'
+set firewall name LAN-to-WAN rule 10 protocol 'tcp'
+set firewall name WAN-to-DMZ default-action 'drop'
+set firewall name WAN-to-DMZ enable-default-log
+set firewall name WAN-to-DMZ rule 10 action 'accept'
+set firewall name WAN-to-DMZ rule 10 destination address '172.16.50.3'
+set firewall name WAN-to-DMZ rule 10 destination port '80'
+set firewall name WAN-to-DMZ rule 10 protocol 'tcp'
+set firewall name WAN-to-DMZ rule 10 source address '0.0.0.0/0'
+set firewall name WAN-to-LAN default-action 'drop'
+set firewall name WAN-to-LAN enable-default-log
+set firewall name WAN-to-LAN rule 1 action 'accept'
+set firewall name WAN-to-LAN rule 1 description 'allow established connections to return'
+set firewall name WAN-to-LAN rule 1 state established 'enable'
+set firewall name WAN-to-LAN rule 1 state related 'enable'
+set interfaces ethernet eth0 address '10.0.17.126/24'
+set interfaces ethernet eth0 description 'SEC350-WAN'
+set interfaces ethernet eth0 hw-id '00:50:56:a1:e1:51'
+set interfaces ethernet eth1 address '172.16.50.2/29'
+set interfaces ethernet eth1 description 'SEC350-DMZ'
+set interfaces ethernet eth1 hw-id '00:50:56:a1:29:d8'
+set interfaces ethernet eth2 address '172.16.150.2/24'
+set interfaces ethernet eth2 description 'SEC350-LAN'
+set interfaces ethernet eth2 hw-id '00:50:56:a1:24:e8'
+set interfaces loopback lo
+set nat source rule 10 description 'NAT from DMZ to WAN'
+set nat source rule 10 outbound-interface 'eth0'
+set nat source rule 10 source address '0.0.0.0'
+set nat source rule 10 translation address 'masquerade'
+set nat source rule 11 description 'NAT FROM LAN TO WAN'
+set nat source rule 11 outbound-interface 'eth0'
+set nat source rule 11 source address '172.16.150.0/24'
+set nat source rule 11 translation address 'masquerade'
+set nat source rule 12 description 'NAT FROM MGMT TO WAN'
+set nat source rule 12 outbound-interface 'eth0'
+set nat source rule 12 source address '172.16.200.0/28'
+set nat source rule 12 translation address 'masquerade'
+set protocols rip interface eth2
+set protocols rip network '172.16.50.0/29'
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set protocols static route 172.16.50.0/29 next-hop 172.16.50.2
+set service dns forwarding allow-from '172.16.50.0/29'
+set service dns forwarding allow-from '172.16.150.0/24'
+set service dns forwarding listen-address '172.16.20.2'
+set service dns forwarding listen-address '172.16.50.2'
+set service dns forwarding listen-address '172.16.150.2'
+set service dns forwarding system
+set service ssh listen-address '0.0.0.0'
+set system config-management commit-revisions '100'
+set system conntrack modules ftp
+set system conntrack modules h323
+set system conntrack modules nfs
+set system conntrack modules pptp
+set system conntrack modules sip
+set system conntrack modules sqlnet
+set system conntrack modules tftp
+set system console device ttyS0 speed '115200'
+set system host-name 'fw1-charlie'
+set system login user vyos authentication encrypted-password '$6$YUTCBnIl7XuxPfv7$UQXsMiDLSJsDs9mPJ2PQ.9IjjMks5MrKu6IlQRJsS.VIvkYeQXFvupJVrZMTQFYjkbTkRshVAYECJS337kHAS/'
+set system login user vyos authentication plaintext-password ''
+set system name-server '10.0.17.2'
+set system ntp server time1.vyos.net
+set system ntp server time2.vyos.net
+set system ntp server time3.vyos.net
+set system syslog global facility all level 'info'
+set system syslog global facility protocols level 'debug'
+set zone-policy zone DMZ from LAN firewall name 'LAN-to-DMZ'
+set zone-policy zone DMZ from WAN firewall name 'WAN-to-DMZ'
+set zone-policy zone DMZ interface 'eth1'
+set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'
+set zone-policy zone LAN from WAN firewall name 'WAN-to-LAN'
+set zone-policy zone LAN interface 'eth2'
+set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'
+set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'
+set zone-policy zone WAN interface 'eth0' | woe|
