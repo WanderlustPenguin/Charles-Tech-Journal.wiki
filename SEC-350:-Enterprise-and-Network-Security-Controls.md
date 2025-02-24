@@ -11,3 +11,10 @@
 * 2/3/25- Third class, new network and wazuh setup
 * [[SEC 350:Lab 3.1]]
 * [[SEC 350:Lab 3.2]]
+***
+## Week 4
+* 2/10/25- Fourth class, firewall pain
+* [[SEC 350:Lab 4.1]]
+***
+## Week 5
+* 2/17/25- Fifth class, didn't happen
