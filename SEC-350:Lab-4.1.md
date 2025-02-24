@@ -1,5 +1,4 @@
-* show configuration commands
- | Fw01  | Second Header |
+| Fw01  | Second Header |
 | ------------- | ------------- |
 | set firewall name DMZ-to-LAN default-action 'drop' |
 set firewall name DMZ-to-LAN enable-default-log |
