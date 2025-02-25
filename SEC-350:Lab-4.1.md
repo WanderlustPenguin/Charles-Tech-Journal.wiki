@@ -204,5 +204,10 @@ set zone-policy zone LAN interface 'eth0'
 set zone-policy zone MGMT from LAN firewall name 'LAN-to-MGMT'
 set zone-policy zone MGMT interface 'eth1' | |
 
+***
 
-* show configuration commands
+
+* show configuration commands- prints configuration commands, which can then be copy pasted into a document
+* set zone-policy zone XXX interface 'eth0'- set each zone to a specific interface
+* set zone-policy zone XXX from YYY firewall name 'YYY-to-XXX'- set up a firewall connecting the two zones
+* if an error occurs between networks, double check the zone and firewall setups to see if communication is interrupted or prevented from returning
