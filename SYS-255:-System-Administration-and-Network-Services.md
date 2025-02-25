@@ -6,10 +6,13 @@
 * 1/23/25- Second class. DNS lab
 * [[SYS 255:Lab 2]]
 ***
-## Week 2
+## Week 3
 * 1/30/25- third class. snowed out
 * [[SYS 255:Lab 3]]
 * [[SYS 255:Lab 4]]
 * [[SYS 255: file permissions]]
 * [[SYS 255: secure ssh]]
-##
+***
+## Week 5
+* 2/20/25- fourth class
+* [[SYS 255:Lab 5]]
