@@ -4,7 +4,8 @@
 * others- set to LAN
 ***
 
-## Network Diagram- https://app.diagrams.net/#G1ErZXanMMNBRBC92KSiYnQYdxyRFPtizV#%7B%22pageId%22%3A%22YmL12bMKpDGza6XwsDPr%22%7D
+## Network Diagram
+* https://app.diagrams.net/#G1ErZXanMMNBRBC92KSiYnQYdxyRFPtizV#%7B%22pageId%22%3A%22YmL12bMKpDGza6XwsDPr%22%7D
 
 ***
 ## FW setup
