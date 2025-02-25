@@ -2,6 +2,7 @@
 * set cables on vsphere
 * FW- adapter 1 is WAN, 2 is LAN
 * others- set to LAN
+
 ***
 ## FW setup
 * upon bootup type 1 to enter interface setup
@@ -15,22 +16,24 @@
 * set up IP address, IP Address:  10.0.5.100, Netmask: 255.255.255.0, Gateway+DNS: 10.0.5.2
 * go to browser and search http://10.0.5.2
 * login is admin, pfsense
-* set hostname and server name (charlie.local)
+* set hostname and server name (fw01-charlie, charlie.local)
 * primary DNS 8.8.8.8, secondary 1.1.1.1
 * unblock RFC 1918
-
-***
-## DHCP setup
+* change DNS to 10.0.5.5
 
 ***
 ### AD01 setup
-* set up IP in server manager- IP Address:  10.0.5.5, Netmask: 255.255.255.0, Gateway+DNS: 10.0.5.2 
+* set up IP and name in server manager- IP Address:  10.0.5.5, Netmask: 255.255.255.0, Gateway+DNS: 10.0.5.2, name ad01-charlie
 * start ADDS in server manager- Manage, add features, Active Directory Domain Service
 * Set forest root domain controller to charlie.local when prompted
 * set up DSRM password from password list
 
 * go to DNS in server manager, right click the server name, and enter DNS manager
-* check if setting up DHCP server first automatically populated lookup zones and if not use notes to fill in devices in 'forward lookup zone, charlie.local, right click then create new A/AAAA host'
+* right click reverse lookup zone, new zone, set as 10.0.5
+* go to forward lookup zone, right click charlie.local, then create new A/AAAA host
+* fw01-charlie, 10.0.5.2, update associated ptr record
+* dhcp01-charlie, 10.0.5.3, update associated ptr record
+* edit ad01-charlie, unclick update associated ptr record apply, re-edit and click update
 
 * go to AD DS in server manager, right click the server name, and enter active directory users and computers
 * right click users, new, user
@@ -38,6 +41,14 @@
 * right click charlie.ward-adm, add to group, domain admins
 
 ***
-## wks01 setup 2
+## DHCP setup
+* useradd, passwd, and usermod -aG wheel charlie
+* nmtui and set up ip/device name
+* double check ping connections. If fail, mess with DNS server again
 
-* lab2 has set to dns
+* ssh in from wks01
+* sudo vi /etc/yum.repos.d/Rocky-BaseOS.repo
+* change all instancess of mirror and mirrorlist to vault
+* yum update
+* sudo dnf install dhcp-server
+* 
