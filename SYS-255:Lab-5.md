@@ -2,6 +2,9 @@
 * set cables on vsphere
 * FW- adapter 1 is WAN, 2 is LAN
 * others- set to LAN
+***
+
+## Network Diagram- https://app.diagrams.net/#G1ErZXanMMNBRBC92KSiYnQYdxyRFPtizV#%7B%22pageId%22%3A%22YmL12bMKpDGza6XwsDPr%22%7D
 
 ***
 ## FW setup
@@ -63,6 +66,8 @@
 
 ***
 ## dhcp server config file
+***
+
 
 #
 # DHCP Server Configuration file.
