@@ -56,7 +56,7 @@
 
 ***
 ## dhcp server config file
-* 
+
 #
 # DHCP Server Configuration file.
 #   see /usr/share/doc/dhcp-server/dhcpd.conf.example
