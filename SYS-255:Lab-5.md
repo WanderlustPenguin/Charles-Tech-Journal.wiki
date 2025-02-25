@@ -39,6 +39,8 @@
 * right click users, new, user
 * create charlie.ward-adm user and uncheck the option to force new password creation
 * right click charlie.ward-adm, add to group, domain admins
+* can do similar, and add organizational units in the same area if requested in assessment
+* if issues arise with previous point, see lab 5 notes
 
 ***
 ## DHCP setup
@@ -53,6 +55,11 @@
 * sudo dnf install dhcp-server
 * sudo nano /etc/dhcp/dhcpd.conf
 * paste config file (requires enter edit mode)
+* systemctl restart dhcpd
+* systemctl enable dhcpd
+* firewall-cmd --add-service=dhcp --permanent
+* firewall-cmd --reload
+* if edited lease time is requested, use lab 4 notes
 
 ***
 ## dhcp server config file
