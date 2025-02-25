@@ -122,7 +122,9 @@ set zone-policy zone WAN interface 'eth0' |
 
  | FWmgmt| Second Header |
 | ------------- | ------------- |
-| set firewall name LAN-to-MGMT rule 1 action 'accept'
+| set firewall name LAN-to-MGMT default-action 'drop'
+set firewall name LAN-to-MGMT enable-default-log
+set firewall name LAN-to-MGMT rule 1 action 'accept'
 set firewall name LAN-to-MGMT rule 1 state established 'enable'
 set firewall name LAN-to-MGMT rule 10 action 'accept'
 set firewall name LAN-to-MGMT rule 10 description 'wazuh agent to wazuh server'
@@ -134,13 +136,13 @@ set firewall name LAN-to-MGMT rule 20 description 'web interface to wazuh for mg
 set firewall name LAN-to-MGMT rule 20 destination address '172.16.200.10'
 set firewall name LAN-to-MGMT rule 20 destination port '443'
 set firewall name LAN-to-MGMT rule 20 protocol 'tcp'
-set firewall name LAN-to-MGMT rule 20 source address '172.16.50.10'
+set firewall name LAN-to-MGMT rule 20 source address '0.0.0.0/0'
 set firewall name LAN-to-MGMT rule 30 action 'accept'
 set firewall name LAN-to-MGMT rule 30 description 'ssh to wazuh from mgmt01'
 set firewall name LAN-to-MGMT rule 30 destination address '172.16.200.10'
 set firewall name LAN-to-MGMT rule 30 destination port '22'
 set firewall name LAN-to-MGMT rule 30 protocol 'tcp'
-set firewall name LAN-to-MGMT rule 30 source address '172.16.150.10'
+set firewall name LAN-to-MGMT rule 30 source address '0.0.0.0/0'
 set firewall name MGMT-to-LAN default-action 'drop'
 set firewall name MGMT-to-LAN enable-default-log
 set firewall name MGMT-to-LAN rule 1 action 'accept'
@@ -151,7 +153,7 @@ set firewall name MGMT-to-LAN rule 3 action 'accept'
 set firewall name MGMT-to-LAN rule 3 description 'allow all mgmt to DMZ'
 set firewall name MGMT-to-LAN rule 3 destination address '172.16.50.0/29'
 set firewall name MGMT-to-LAN rule 3 log 'enable'
-set firewall name MGMT-to-LAN rule 3 source address '172.16.200.0/28'
+set firewall name MGMT-to-LAN rule 3 source address '0.0.0.0/0'
 set firewall name MGMT-to-LAN rule 3 state established 'enable'
 set firewall name MGMT-to-LAN rule 110 action 'accept'
 set firewall name MGMT-to-LAN rule 110 description 'allow all MGMT to LAN'
@@ -165,9 +167,16 @@ set interfaces ethernet eth1 address '172.16.200.2/28'
 set interfaces ethernet eth1 description 'SEC350-MGMT'
 set interfaces ethernet eth1 hw-id '00:50:56:a1:89:8f'
 set interfaces loopback lo
+set nat source rule 30 description 'MGMT-LAN'
+set nat source rule 30 outbound-interface 'eth0'
+set nat source rule 30 source address '172.16.200.0'
+set nat source rule 30 translation address 'masquerade'
 set protocols rip interface eth0
 set protocols rip network '172.16.200.0/28'
+set protocols rip network '172.16.150.0/24'
 set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
+set protocols static route 172.16.50.0/24 next-hop 172.16.150.3
+set protocols static route 172.16.50.0/29 next-hop 172.16.150.2
 set service dns forwarding allow-from '172.16.200.0/28'
 set service dns forwarding listen-address '172.16.200.2'
 set service dns forwarding system
