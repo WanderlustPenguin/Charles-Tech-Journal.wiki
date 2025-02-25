@@ -51,4 +51,21 @@
 * change all instancess of mirror and mirrorlist to vault
 * yum update
 * sudo dnf install dhcp-server
-* 
+* sudo nano /etc/dhcp/dhcpd.conf
+* paste config file
+
+***
+## dhcp server config file
+* #
+# DHCP Server Configuration file.
+#   see /usr/share/doc/dhcp-server/dhcpd.conf.example
+#   see dhcpd.conf(5) man page
+#
+subnet 10.0.5.0 netmask 255.255.255.0 {
+        option routers 10.0.5.2;
+        option subnet-mask 255.255.255.0;
+        option domain-name "charlie.local";
+        option domain-name-servers 10.0.5.5;
+        range 10.0.5.100 10.0.5.150;
+        default-lease-time 3600;
+        max-lease-time 14400;
