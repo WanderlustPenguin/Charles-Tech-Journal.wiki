@@ -18,3 +18,7 @@
 ***
 ## Week 5
 * 2/17/25- Fifth class, didn't happen
+***
+## Week 6
+2/24/25- 6th class, jump boxes
+* [[SEC 350:Lab 6.1]]
