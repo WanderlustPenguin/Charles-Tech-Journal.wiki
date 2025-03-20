@@ -16,3 +16,6 @@
 ## Week 5
 * 2/20/25- fourth class
 * [[SYS 255:Lab 5]]
+## Week 5
+* 2/27/25- Fifth class
+* [[SYS 255:Lab 6]]
