@@ -22,3 +22,10 @@
 ## Week 6
 2/24/25- 6th class, jump boxes
 * [[SEC 350:Lab 6.1]]
+***
+## Week 7
+3/17/25- 7th class, prep
+***
+## Week 8
+3/24/25- 8th class, assessment
+* [[SEC 350:Assessment]]
