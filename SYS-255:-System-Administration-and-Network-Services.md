@@ -19,3 +19,15 @@
 ## Week 5
 * 2/27/25- Fifth class
 * [[SYS 255:Lab 6]]
+***
+## Week 6
+* 2/27/25- sixth class, assessment prep
+***
+## Week 7
+* 2/27/25- seventh class, assessment
+***
+## Week 5
+* 2/27/25- eighth class
+* [[SYS 255:Lab 7.1]]
+* [[SYS 255:Lab 7.2]]
+* [[SYS 255:Lab 7.3]]
