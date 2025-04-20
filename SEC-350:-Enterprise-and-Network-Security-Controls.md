@@ -29,3 +29,5 @@
 ## Week 8
 3/24/25- 8th class, assessment
 * [[SEC 350:Assessment]]
+***
+* [[SEC 350:Lab 9.1]]
