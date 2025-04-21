@@ -31,3 +31,4 @@
 * [[SEC 350:Assessment]]
 ***
 * [[SEC 350:Lab 9.1]]
+* [[SEC 350:Project 2]]
