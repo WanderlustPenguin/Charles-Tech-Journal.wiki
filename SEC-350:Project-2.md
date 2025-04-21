@@ -1,9 +1,9 @@
-## Edge
+# Edge
 * create key- wg genkey | tee privatekey | wg pubkey > publickey
 
 ***
 
-# wireguard interface setup
+## wireguard interface setup
 * set interfaces wireguard wg0 address '10.0.1.1/24'
 * set interfaces wireguard wg0 description 'VPN'
 * set interfaces wireguard wg0 
@@ -12,7 +12,7 @@
 
 ***
 
-# wireguard peer setup
+## wireguard peer setup
 * set interfaces wireguard wg0 peer charlie address 10.0.17.26
 * set interfaces wireguard wg0 peer charlie allowed-ips 10.0.1.2/32
 * set interfaces wireguard wg0 peer charlie port 51820
@@ -20,7 +20,7 @@
 
 ***
 
-# firewall setup
+## firewall setup
 * set firewall name VPN-to-LAN default-action drop
 * set firewall name VPN-to-LAN enable-default-log
 * set firewall name VPN-to-LAN rule 10 action 'accept'
@@ -37,7 +37,7 @@
 
 ***
 
-## FWMGMT firewall
+# FWMGMT firewall
 * set firewall name LAN-to-MGMT rule 15 action accept
 * set firewall name LAN-to-MGMT rule 15 destination address 172.16.200.11
 * set firewall name LAN-to-MGMT rule 15 destination port 3389
@@ -46,13 +46,13 @@
 
 ***
 
-## Traveler
+# Traveler
 * download wireguard
 * add empty tunnel
 
 ***
 
-# insert into table
+## insert into table
 * [Interface]
 * PrivateKey = (traveler private key)
 * ListenPort = 51820
