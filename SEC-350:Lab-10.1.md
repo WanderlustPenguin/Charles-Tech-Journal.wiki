@@ -1,4 +1,4 @@
-#Firewall setup
+# Firewall setup
 
 ***
 
@@ -27,7 +27,7 @@
 * set firewall name LAN-to-MGMT rule 42 source address '172.16.150.0/24'
 
 ***
-#Issues
+# Issues
 
 ***
 
