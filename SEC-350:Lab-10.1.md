@@ -33,4 +33,6 @@
 
 * struggled to set up active directory connection with WKS - solved by rebuilding the AD in a different way
 
+* MGMT02 doesn't have internet to download agent - I modified the firewall to temporarily give it internet access
+
 * RDP from MGMT02 to WKS didn't register as RDP in wazuh - didn't properly solve, so found other ways to prove what occured. For some reason the failed RDP is registered as originating from MGMT02 deeper in the log, but not the successful one.
