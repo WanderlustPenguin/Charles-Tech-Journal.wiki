@@ -109,7 +109,8 @@ network:
     enp0s3:
       dhcp4: no
       nameservers:
-        - addresses:
+        search: [pain.local]
+        addresses:
             - 10.0.5.10
       routes:
         - to: 0.0.0.0/0
