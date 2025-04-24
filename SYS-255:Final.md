@@ -70,6 +70,7 @@ sudo ip route add default via 10.0.2.1
 sudo apt install iptables-persistent
 sudo netfilter-persistent save
 ```
+* after setting up domain, can shift to dhcp
 ***
 # AD4
 * Hostname - AD-4
