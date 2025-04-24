@@ -66,8 +66,7 @@ sudo ip route add default via 10.0.2.1
 ```
 * sudo nano /etc/resolv.conf
 * add nameserver 8.8.8.8
-```
-yaml
+``` yaml
 sudo apt install iptables-persistent
 sudo netfilter-persistent save
 ```
@@ -83,4 +82,18 @@ sudo netfilter-persistent save
 ***
 # DHCP
 * ubuntu server
-* 
+* sudo nano /etc/dhcp/dhcpd.conf
+``` yaml
+option domain-name "pain.local";
+option domain-name-servers 8.8.8.8;
+default-lease-time 3600;
+max-lease-time 14400;
+authoritative;
+
+subnet 10.0.2.0 netmask 255.255.255.0 {
+  range 10.0.2.20 10.0.2.30;
+  option routers 10.0.2.1;
+  option subnet-mask 255.255.255.0;
+  option broadcast-address 10.0.2.255;
+}
+```
