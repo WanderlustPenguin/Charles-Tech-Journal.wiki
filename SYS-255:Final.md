@@ -28,11 +28,13 @@ sudo ufw enable
 * uncomment net.ipv4.ip_forward=1
 * save
 * sudo sysctl -p
-* sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
-* sudo iptables -A FORWARD -i eth1 -o eth0 -s 10.0.2.0/24 -j ACCEPT
-* sudo iptables -A FORWARD -i eth0 -o eth1 -m state --state ESTABLISHED,RELATED -j ACCEPT
-* sudo apt install iptables-persistent
-* sudo netfilter-persistent save
+```yaml
+sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+sudo iptables -A FORWARD -i eth1 -o eth0 -s 10.0.2.0/24 -j ACCEPT
+sudo iptables -A FORWARD -i eth0 -o eth1 -m state --state ESTABLISHED,RELATED -j ACCEPT
+sudo apt install iptables-persistent
+sudo netfilter-persistent save
+```
 ***
 ## Netplan
 * sudo nano /etc/netplan/01-netcfg.yaml
