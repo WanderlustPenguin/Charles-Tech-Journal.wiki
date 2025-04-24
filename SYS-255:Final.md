@@ -72,3 +72,8 @@ sudo apt install iptables-persistent
 sudo netfilter-persistent save
 ```
 ***
+# AD4
+* Hostname - AD-4
+* Ip 10.0.2.5
+* Default gateway- 10.0.2.1
+* DNS 10.0.2.1, 8.8.8.8
