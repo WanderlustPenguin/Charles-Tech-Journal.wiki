@@ -34,17 +34,6 @@
 ***
 ## Netplan
 * sudo nano /etc/netplan/01-netcfg.yaml
-* network:
-*   version: 2
-*   renderer: networkd
-*   ethernets:
-*     enp0s3:
-*       dhcp4: no
-*       dhcp6: no
-*       addresses:
-*         - 10.0.2.1/24
-*     enp0s8:
-*       dhcp4: yes
 
 ```yaml
 network:
