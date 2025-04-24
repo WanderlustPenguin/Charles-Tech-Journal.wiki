@@ -80,6 +80,7 @@ sudo netfilter-persistent save
 * Install DNS and AD DS on server manager
 * Domainname -pain.local
 * admin account - wu
+* password - Minecraft
 ***
 # DHCP
 * ubuntu server
