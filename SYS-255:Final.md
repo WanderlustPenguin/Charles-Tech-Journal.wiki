@@ -83,6 +83,8 @@ sudo netfilter-persistent save
 # DHCP
 * ubuntu server
 * ip - 10.0.2.7
+* hostname - vboxuser
+* password - changeme
 * sudo apt install isc-dhcp-server -y
 * sudo nano /etc/dhcp/dhcpd.conf
 ``` yaml
