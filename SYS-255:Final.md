@@ -36,9 +36,9 @@
 * sudo nano /etc/netplan/01-netcfg.yaml
 * network:
 *   version: 2
-*   renderer: networkd
-*   ethernets:
-*     enp0s3:
+   renderer: networkd
+   ethernets:
+     enp0s3:
 *       dhcp4: no
 *       dhcp6: no
 *       addresses:
