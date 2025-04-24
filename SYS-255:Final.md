@@ -8,8 +8,8 @@
 # Ubuntu Firewall: Test3firewall
 * ip 10.0.2.1
 * Hostname- Test3-firewall
-* username FW-3
-* password-Minecraft
+* Username FW-3
+* Password-Minecraft
 ***
 * Set adaper 1 to internal network (work)
 * Set adapter 2 to bridge
@@ -77,3 +77,10 @@ sudo netfilter-persistent save
 * Ip 10.0.2.5
 * Default gateway- 10.0.2.1
 * DNS 10.0.2.1, 8.8.8.8
+***
+* Install DNS and AD DS on server manager
+* Domainname -pain.local
+***
+# DHCP
+* ubuntu server
+* 
