@@ -82,6 +82,7 @@ sudo netfilter-persistent save
 ***
 # DHCP
 * ubuntu server
+* ip - 10.0.2.7
 * sudo apt install isc-dhcp-server -y
 * sudo nano /etc/dhcp/dhcpd.conf
 ``` yaml
@@ -97,4 +98,19 @@ subnet 10.0.2.0 netmask 255.255.255.0 {
   option subnet-mask 255.255.255.0;
   option broadcast-address 10.0.2.255;
 }
+```
+```yaml
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s3:
+      dhcp4: no
+      nameservers:
+        - addresses:
+            - 10.0.5.10
+      routes:
+        - to: 0.0.0.0/0
+        - via: 10.0.2.1
+
 ```
