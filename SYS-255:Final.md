@@ -87,7 +87,7 @@ sudo netfilter-persistent save
 * sudo nano /etc/dhcp/dhcpd.conf
 ``` yaml
 option domain-name "pain.local";
-option domain-name-servers 8.8.8.8;
+option domain-name-servers 10.0.5.10;
 default-lease-time 3600;
 max-lease-time 14400;
 authoritative;
