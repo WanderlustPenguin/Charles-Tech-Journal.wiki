@@ -58,4 +58,5 @@ network:
         - 10.0.2.1/24
     enp0s8:
       dhcp4: yes
+```
 * Sudo netplan apply
