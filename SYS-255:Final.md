@@ -6,7 +6,7 @@
 * We used Virtualbox features to create the Windows device
 ***
 # Ubuntu Firewall: Test3firewall
-* ip 10.0.2.15
+* ip 10.0.2.1
 * Hostname- Test3-firewall
 * username FW-3
 * password-Minecraft
@@ -53,3 +53,22 @@ network:
       dhcp4: yes
 ```
 * Sudo netplan apply
+***
+# WKS1
+***
+* Create as ubuntu desktop
+* Ip- 10.0.2.100
+* Username vboxuser
+* Password-changeme
+***
+```yaml
+sudo ip route add default via 10.0.2.1
+```
+* sudo nano /etc/resolv.conf
+* add nameserver 8.8.8.8
+```
+yaml
+sudo apt install iptables-persistent
+sudo netfilter-persistent save
+```
+***
