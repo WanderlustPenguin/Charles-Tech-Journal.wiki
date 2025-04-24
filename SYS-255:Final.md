@@ -45,7 +45,7 @@
 *         - 10.0.2.1/24
 *     enp0s8:
 *       dhcp4: yes
-`network:
+` network:
 
 version: 2
 
@@ -59,5 +59,5 @@ enp0s3:
   addresses:
     - 10.0.2.1/24
 enp0s8:
-  dhcp4: yes`
+  dhcp4: yes `
 * Sudo netplan apply
