@@ -82,6 +82,7 @@ sudo netfilter-persistent save
 ***
 # DHCP
 * ubuntu server
+* sudo apt install isc-dhcp-server -y
 * sudo nano /etc/dhcp/dhcpd.conf
 ``` yaml
 option domain-name "pain.local";
