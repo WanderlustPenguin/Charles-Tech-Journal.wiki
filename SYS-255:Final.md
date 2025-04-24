@@ -1,0 +1,49 @@
+# Virtualbox
+***
+* Install Virtualbox on a **NON-VM** workstation
+* Install a OS ISO/OVF (not always needed, Virtualbox can create some VMs using built in features)
+* We used https://ubuntu.com/download/desktop for our ubuntu device
+* We used Virtualbox features to create the Windows device
+***
+# Ubuntu Firewall: Test3firewall
+* ip 10.0.2.15
+* Hostname- Test3-firewall
+* username FW-3
+* password-Minecraft
+***
+* Set adaper 1 to internal network (work)
+* Set adapter 2 to bridge
+***
+* sudo ufw default deny incoming
+* sudo ufw default allow outgoing
+* sudo ufw allow ssh
+* sudo ufw allow 80/tcp
+* sudo ufw allow 443/tcp
+* sudo ufw allow from 10.0.2.0/24
+* sudo ufw enable
+***
+* sudo nano /etc/sysctl.conf
+* uncomment net.ipv4.ip_forward=1
+* save
+* sudo sysctl -p
+* sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+* sudo iptables -A FORWARD -i eth1 -o eth0 -s 10.0.2.0/24 -j ACCEPT
+* sudo iptables -A FORWARD -i eth0 -o eth1 -m state --state ESTABLISHED,RELATED -j ACCEPT
+* sudo apt install iptables-persistent
+* sudo netfilter-persistent save
+***
+## Netplan
+* sudo nano /etc/netplan/01-netcfg.yaml
+* network:
+*   version: 2
+*   renderer: networkd
+*   ethernets:
+*     enp0s3:
+*       dhcp4: no
+*       dhcp6: no
+*       addresses:
+*         - 10.0.2.1/24
+*     enp0s8:
+*       dhcp4: yes
+
+* Sudo netplan apply
